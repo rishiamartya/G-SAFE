@@ -1,0 +1,22 @@
+{
+  "step": 90,
+  "registered_figures": 84,
+  "completed_figures": 84,
+  "failed_figures": 0,
+  "cached_figures": 0,
+  "font": "DejaVu Sans",
+  "regular_font": "DejaVuSans.ttf",
+  "bold_font": "DejaVuSans-Bold.ttf",
+  "jpg_dpi": 900,
+  "formats": [
+    "JPG",
+    "PDF"
+  ],
+  "geographic_display_crs": "EPSG:4326",
+  "figure_numbers": false,
+  "synthetic_data_created": false,
+  "new_downloads": false,
+  "scientific_adoption_hold_preserved": true,
+  "elapsed_minutes": 5.454357719421386,
+  "status": "PUBLICATION_FIGURES_COMPLETE"
+}

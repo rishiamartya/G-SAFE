@@ -1,0 +1,26 @@
+check,status,detail
+Population 2017,PASS,"1,076,121 estimated residents"
+Population 2018,PASS,"1,087,823 estimated residents"
+Population 2019,PASS,"1,099,438 estimated residents"
+Population 2020,PASS,"1,110,324 estimated residents"
+Population 2021,PASS,"1,121,297 estimated residents"
+Population 2022,PASS,"1,128,995 estimated residents"
+Population 2023,PASS,"1,139,053 estimated residents"
+Population 2024,PASS,"1,149,165 estimated residents"
+Population 2025,PASS,"1,159,442 estimated residents"
+Population 2026,PASS,"1,169,504 estimated residents"
+Google Open Buildings,PASS,Mean mapped coverage: 14.59%
+River discharge screening,WARN,8 plausible candidates; river identity remains unverified
+CHIRPS climatology band order,PASS,"Mean, standard deviation, maximum, minimum"
+Drainage density integration,PASS,"17,614 spatial cells enriched"
+Environmental archive,PASS,30/30 layers passed alignment and coverage checks
+Historical composite consistency,WARN,Temporal sampling and 2026 aggregation differences remain; quantitative change analysis not yet approved
+Live weather time series,PASS,336 continuous hourly records
+guwahati_wards.gpkg,PASS,Available
+03_01_hourly_weather.parquet,PASS,Available
+04_02_flood_processing_manifest.csv,PASS,Available
+06_detection_recurrence.tif,PASS,Available
+09_spatial_features.parquet,PASS,Available
+09_predictor_stack.tif,PASS,Available
+buildings.gpkg,PASS,Available
+63_live_status.json,PASS,Available

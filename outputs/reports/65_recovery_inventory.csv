@@ -1,0 +1,20 @@
+dataset,status,coverage_pct,classes,path,format,records,missing_days
+ESRI 2017,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2017.tif,,,
+ESRI 2018,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 10, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2018.tif,,,
+ESRI 2019,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2019.tif,,,
+ESRI 2020,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 10, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2020.tif,,,
+ESRI 2021,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2021.tif,,,
+ESRI 2022,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2022.tif,,,
+ESRI 2023,ACQUIRED_REVIEW_REQUIRED,100.0,"[1, 2, 4, 5, 7, 8, 11]",/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/esri_lulc/esri_lulc_2023.tif,,,
+flood:AS_2025_07_04_10,READABLE_REVIEW_REQUIRED,,,,GeoTIFF,,
+flood:AS_2025_07_04_10,READABLE_REVIEW_REQUIRED,,,,TIFF,,
+PERSIANN 2017,CACHE_PRESERVED,,,,,365.0,0.0
+PERSIANN 2018,CACHE_PRESERVED,,,,,365.0,0.0
+PERSIANN 2019,CACHE_PRESERVED,,,,,365.0,0.0
+PERSIANN 2020,CACHE_PRESERVED,,,,,366.0,0.0
+PERSIANN 2021,CACHE_PRESERVED,,,,,364.0,1.0
+PERSIANN 2022,CACHE_PRESERVED,,,,,365.0,0.0
+PERSIANN 2023,CACHE_PRESERVED,,,,,365.0,0.0
+PERSIANN 2024,CACHE_PRESERVED,,,,,366.0,0.0
+PERSIANN 2025,CACHE_PRESERVED,,,,,365.0,0.0
+PERSIANN 2026,CACHE_PRESERVED,,,,,212.0,153.0

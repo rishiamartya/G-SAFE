@@ -1,0 +1,13 @@
+{
+  "population_total_consistent": true,
+  "population_difference": 0.0,
+  "road_input_km": 2260.738421350509,
+  "road_allocated_km": 2253.9769455109026,
+  "road_allocation_difference_km": 6.761475839606192,
+  "road_allocation_difference_pct": 0.2990826260902424,
+  "road_allocation_pass": true,
+  "building_valid_cells": 17614,
+  "building_missing_cells": 0,
+  "unassigned_facility_records": 0,
+  "ward_count": 60
+}

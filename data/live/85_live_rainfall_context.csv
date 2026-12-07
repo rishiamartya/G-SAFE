@@ -1,0 +1,13 @@
+period,duration_hours,window_start_ist,rainfall_mm,valid_hours,complete_window,historical_wet_window_percentile,relative_rainfall_severity,source
+Recent,3,2026-12-02T19:00:00+05:30,0.0,3,True,0.0,Dry,Open-Meteo model estimates
+Forecast,3,2026-12-02T23:00:00+05:30,0.0,3,True,0.0,Dry,Open-Meteo model estimates
+Recent,6,2026-12-02T16:00:00+05:30,0.0,6,True,0.0,Dry,Open-Meteo model estimates
+Forecast,6,2026-12-02T23:00:00+05:30,0.0,6,True,0.0,Dry,Open-Meteo model estimates
+Recent,12,2026-12-02T10:00:00+05:30,0.0,12,True,0.0,Dry,Open-Meteo model estimates
+Forecast,12,2026-12-02T23:00:00+05:30,0.0,12,True,0.0,Dry,Open-Meteo model estimates
+Recent,24,2026-12-01T22:00:00+05:30,0.0,24,True,0.0,Dry,Open-Meteo model estimates
+Forecast,24,2026-12-02T23:00:00+05:30,0.0,24,True,0.0,Dry,Open-Meteo model estimates
+Recent,48,2026-11-30T22:00:00+05:30,0.0,48,True,0.0,Dry,Open-Meteo model estimates
+Forecast,48,2026-12-02T23:00:00+05:30,0.0,48,True,0.0,Dry,Open-Meteo model estimates
+Recent,72,2026-11-29T22:00:00+05:30,0.0,72,True,0.0,Dry,Open-Meteo model estimates
+Forecast,72,2026-12-02T23:00:00+05:30,0.0,72,True,0.0,Dry,Open-Meteo model estimates

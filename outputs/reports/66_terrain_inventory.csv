@@ -1,0 +1,15 @@
+feature,unit,resolution_m,valid_cells,coverage_pct,minimum,maximum,mean,status,path
+elevation_m,m,100,17614,100.0,42.75,285.739990234375,77.83336639404297,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/elevation_m.tif
+slope_deg,degree,100,17614,100.0,0.062410932034254074,40.52346420288086,6.359457969665527,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/slope_deg.tif
+aspect_sin,dimensionless,100,17614,100.0,-0.9944180250167847,0.9946000576019287,-0.02058465965092182,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/aspect_sin.tif
+aspect_cos,dimensionless,100,17614,100.0,-0.9987489581108093,0.9974940419197083,-0.005943421274423599,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/aspect_cos.tif
+riley_tri_m,m,100,17614,100.0,0.15708203613758087,68.93375396728516,9.85128116607666,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/riley_tri_m.tif
+surface_laplacian_m_inv,m-1,100,17614,100.0,-0.014511111192405224,0.01598888821899891,2.0569497792166658e-05,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/surface_laplacian_m_inv.tif
+upstream_area_km2,km2,100,17614,100.0,0.007684122305363417,211.26751708984375,1.5586068630218506,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/upstream_area_km2.tif
+hand_m,m,100,17614,100.0,0.0,226.6000213623047,20.611785888671875,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/hand_m.tif
+specific_catchment_area_m,m,100,17614,100.0,85.37913513183594,2347416.75,17317.85546875,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/specific_catchment_area_m.tif
+twi,dimensionless,100,17614,100.0,4.78318452835083,17.871814727783203,8.363893508911133,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/twi.tif
+spi_m,m,100,17614,100.0,0.4646252393722534,251128.0625,687.6495971679688,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/spi_m.tif
+log_spi,dimensionless,100,17614,100.0,0.33311766386032104,11.374175071716309,3.0784029960632324,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/log_spi.tif
+aspect_deg,degree,100,17614,100.0,0.012420654296875,359.9602355957031,186.58358764648438,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/aspect_deg.tif
+drainage_length_density_km_km2,km/km2,100,17614,100.0,0.0,3.0324580669403076,0.39423150622092434,PASS,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/terrain_hydrology/aligned_100m/drainage_length_density_km_km2.tif

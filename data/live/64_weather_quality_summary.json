@@ -1,0 +1,23 @@
+{
+  "source": "Open-Meteo",
+  "checked_at_utc": "2026-12-02T07:39:11.880648+00:00",
+  "recent_model_estimates": {
+    "3h_mm": 0.0,
+    "6h_mm": 0.0,
+    "12h_mm": 0.0,
+    "24h_mm": 0.0,
+    "48h_mm": 0.0,
+    "72h_mm": 0.0,
+    "168h_mm": 0.0
+  },
+  "forecasts": {
+    "3h_mm": 0.0,
+    "6h_mm": 0.0,
+    "12h_mm": 0.0,
+    "24h_mm": 0.0,
+    "48h_mm": 0.0,
+    "72h_mm": 0.0,
+    "168h_mm": null
+  },
+  "station_observations": false
+}

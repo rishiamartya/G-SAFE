@@ -1,0 +1,20 @@
+{
+  "step": 62,
+  "timestamp": "2026-12-02T12:56:55.625287+05:30",
+  "available_datasets": 13,
+  "failed_datasets": 0,
+  "historical_reference_files": 65,
+  "population_years_requested": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2025
+  ],
+  "population_estimates_not_census": true,
+  "osm_completeness_verified": false,
+  "official_relief_shelters_verified": false,
+  "independent_flood_validation_completed": false,
+  "status": "EXPOSURE_DATABASE_READY",
+  "failures": []
+}

@@ -1,0 +1,19 @@
+{
+  "total_acquisitions": 557,
+  "reference_acquisitions": 278,
+  "monsoon_acquisitions": 279,
+  "reference_groups": 30,
+  "coverage_assessment_scale_m": 100,
+  "near_complete_threshold_pct": 95,
+  "partial_threshold_pct": 50,
+  "minimum_reference_acquisitions": 3,
+  "reference_count_method": "Sum of joint VV/VH support per acquisition on the 100 m UTM grid.",
+  "event_readiness": "Municipal coverage of overlap between joint event VV/VH validity and per-pixel reference count >= 3 at 100 m. Recalculate the pixel mask at the flood processing resolution.",
+  "rainfall_source": "Step 03_01 Open-Meteo historical ERA5 precipitation at municipal centroid",
+  "reference_rainfall_72h_p90_mm": 22.04000000000001,
+  "reference_rainfall_method": "Flag above pooled reference-season p90 for review. Missing windows retained and explicit. No rainfall-based exclusions.",
+  "processing_status": {
+    "ready_complete": 187,
+    "ready_limited": 92
+  }
+}

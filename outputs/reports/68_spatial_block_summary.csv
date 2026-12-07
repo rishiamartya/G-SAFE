@@ -1,0 +1,5 @@
+block_size_m,total_blocks,training_blocks,positive_blocks,minimum_training_cells,maximum_training_cells,median_training_cells
+1000,224,217,59,1,100,72.0
+2000,66,64,26,1,400,260.5
+3000,36,35,18,1,900,369.0
+5000,15,15,11,1,2127,939.0

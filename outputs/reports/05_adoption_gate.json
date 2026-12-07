@@ -1,0 +1,13 @@
+{
+  "step": "05",
+  "status": "hold",
+  "archive_role": "provisional_satellite_observed_flood_candidates",
+  "downstream_approved": false,
+  "blocked_uses": [
+    "step_06_recurrence",
+    "step_10_susceptibility_labels"
+  ],
+  "reason": "The bounded investigation is complete. Results support provisional open-water candidates only. Same-sensor agreement was low and varied strongly by event, with no tested replacement justified for downstream use.",
+  "assessment": "outputs/reports/05_03_qc/assessment.md",
+  "independent_optical_availability_screen": "outputs/reports/05_04_optical_reference_screen.csv"
+}

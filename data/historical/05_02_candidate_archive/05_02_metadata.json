@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "acquisitions": 279,
+  "method": "pilot-v1",
+  "pilot_metadata": "outputs/reports/05_01_pilot_metadata_2022.json",
+  "map_scope": "Conservative radar candidate open-water inundation with separate mappable coverage",
+  "agreement_report": "outputs/reports/05_01_01_mbrsc_positive_agreement.csv",
+  "accuracy_limit": "Independent spatial accuracy remains undetermined.",
+  "adoption_gate": "outputs/reports/05_adoption_gate.json",
+  "annual_union": "A pixel flagged as a flood candidate on any eligible acquisition. Annual support and candidate masks are separate.",
+  "scientific_status": "provisional"
+}

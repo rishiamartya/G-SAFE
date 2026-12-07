@@ -1,0 +1,3 @@
+feature_a,feature_b,spearman_rho,absolute_rho
+slope_deg,riley_tri_m,0.9901346122804678,0.9901346122804678
+drainage_length_density_km_km2,distance_to_drainage_m,-0.8914536444537479,0.8914536444537479

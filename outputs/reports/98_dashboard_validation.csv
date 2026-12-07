@@ -1,0 +1,32 @@
+check,status
+Municipal wards,PASS
+Historical acquisitions,PASS
+Historical annual scenarios,PASS
+Annual ward scenarios,PASS
+Annual SAR raster 2017,PASS
+Annual SAR raster 2018,PASS
+Annual SAR raster 2019,PASS
+Annual SAR raster 2020,PASS
+Annual SAR raster 2021,PASS
+Annual SAR raster 2022,PASS
+Annual SAR raster 2023,PASS
+Annual SAR raster 2024,PASS
+Annual SAR raster 2025,PASS
+Annual SAR raster 2026,PASS
+Detection recurrence raster,PASS
+Observation support raster,PASS
+All acquisition raster paths,PASS
+GeoAI spatial predictions,PASS
+Refined susceptibility raster,PASS
+SHAP importance,PASS
+Ward exposure,PASS
+Ground intelligence candidates,PASS
+Satellite-news comparisons,PASS
+Live weather provenance,PASS
+Scientific adoption hold,PASS
+Import dashboard.maps,PASS
+Import dashboard.modules.overview,PASS
+Import dashboard.modules.live,PASS
+Import dashboard.modules.historical,PASS
+Import dashboard.modules.spatial,PASS
+Import dashboard.modules.ground,PASS

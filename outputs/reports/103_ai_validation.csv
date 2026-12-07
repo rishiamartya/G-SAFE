@@ -1,0 +1,30 @@
+check,status,detail
+Database: historical,PASS,10 records
+Database: historical_ward,PASS,600 records
+Database: events,PASS,279 records
+Database: susceptibility,PASS,60 records
+Database: shap,PASS,18 records
+Database: models,PASS,7 records
+Database: exposure,PASS,60 records
+Database: population,PASS,"2,760 records"
+Database: city_exposure,PASS,6 records
+Database: rainfall,PASS,6 records
+Database: weather,PASS,336 records
+Database: sentinel,PASS,8 records
+Database: imerg,PASS,6 records
+Database: news,PASS,74 records
+Database: comparison,PASS,33 records
+Database: recent_news,PASS,12 records
+Top 5 wards by relative flood susceptibility,PASS,5 records
+Compare historical flood evidence in 2017 and 2026,PASS,2 records
+Latest 24-hour rainfall forecast,PASS,12 records
+Top 5 SHAP predictors,PASS,5 records
+Top 5 wards by road exposure,PASS,5 records
+News reports from Anil Nagar,PASS,10 records
+Compare GeoAI model performance,PASS,7 records
+Historical flood evidence for Ward 10 in 2026,PASS,1 records
+Reject arbitrary file access,PASS,
+Scientific safety gate,PASS,
+Ollama connection,PASS,qwen2.5:3b
+Local LLM end-to-end query,PASS,Local Ollama + Python | 5.4s
+Dashboard assistant import,PASS,

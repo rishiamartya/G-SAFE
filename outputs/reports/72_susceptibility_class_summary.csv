@@ -1,0 +1,6 @@
+relative_susceptibility_class,cells,minimum_score,maximum_score,mean_score,class_name,area_km2,modelled_area_pct
+1,10926,0.0,0.0,0.0,Very Low,109.26,62.92691355180556
+2,0,,,,Low,0.0,0.0
+3,0,,,,Moderate,0.0,0.0
+4,2964,3.536203e-05,0.03951224,0.01609312,High,29.64,17.070782698842365
+5,3473,0.039541215,31.980291,1.600746,Very High,34.730000000000004,20.00230374935207

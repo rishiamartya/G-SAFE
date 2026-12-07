@@ -1,0 +1,6 @@
+dataset,layer,status,error,approved_for_modelling
+geomorphology,geomorphology:AS_GM50K_0506,ACCESS_UNRESOLVED,Public WFS unavailable,False
+lithology,organization:LITHOLOG,ACCESS_UNRESOLVED,Public WFS unavailable,False
+soil_texture,soil:SOIL_TEX_250K,ACCESS_UNRESOLVED,Public WFS unavailable,False
+waterbodies,forest:GIM_waterbodies,ACCESS_UNRESOLVED,Public WFS unavailable,False
+lineaments,lineament:AS_LN50K_0506,ACCESS_UNRESOLVED,Public WFS unavailable,False

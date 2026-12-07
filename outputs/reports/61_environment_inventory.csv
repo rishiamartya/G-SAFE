@@ -1,0 +1,31 @@
+year,dataset,source,path,coverage_pct,minimum,maximum,mean
+2017,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2017.tif,100.0,0.0,7.0,4.762348132167594
+2017,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2017.tif,100.0,0.026975851505994797,0.6963430047035217,0.4012390496014687
+2017,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2017.tif,100.0,-0.20949840545654297,0.784079909324646,0.38534995102485203
+2018,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2018.tif,100.0,0.0,7.0,4.714999432269785
+2018,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2018.tif,100.0,0.02716851979494095,0.7201306819915771,0.41299148917492584
+2018,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2018.tif,100.0,-0.21160514652729034,0.7684347629547119,0.3784595560505333
+2019,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2019.tif,100.0,0.0,7.0,4.848529578744181
+2019,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2019.tif,100.0,0.02770528756082058,0.7162486910820007,0.45523711631081526
+2019,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2019.tif,100.0,-0.21281787753105164,0.7906674146652222,0.43186289565419866
+2020,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2020.tif,100.0,0.0,7.0,4.695980470080618
+2020,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2020.tif,100.0,0.02678079716861248,0.693052351474762,0.39826094337978146
+2020,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2020.tif,100.0,-0.19287656247615814,0.800732433795929,0.3946865182278211
+2021,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2021.tif,100.0,0.0,7.0,4.908992846599296
+2021,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2021.tif,100.0,0.028760846704244614,0.7015929222106934,0.4575325522352481
+2021,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2021.tif,100.0,-0.18181374669075012,0.7376994490623474,0.3916639496507849
+2022,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2022.tif,100.0,0.0,7.0,4.905756784376065
+2022,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2022.tif,100.0,0.026210447773337364,0.7178983092308044,0.4738869546671822
+2022,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2022.tif,100.0,-0.14638841152191162,0.806179404258728,0.4110055911480094
+2023,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2023.tif,100.0,0.0,7.0,5.01118428522766
+2023,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2023.tif,100.0,0.028239663690328598,0.6687572002410889,0.4392740507223633
+2023,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2023.tif,100.0,-0.18040961027145386,0.7809762954711914,0.4179522590931834
+2024,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2024.tif,100.0,0.0,7.0,4.897467923242875
+2024,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2024.tif,100.0,0.028367355465888977,0.6905050873756409,0.43144528974994784
+2024,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2024.tif,100.0,-0.2255319356918335,0.7994198799133301,0.39290874553210375
+2025,lulc,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/lulc_2025.tif,100.0,0.0,7.0,4.796639037129556
+2025,built_probability,Dynamic World annual composite at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/built_probability_2025.tif,100.0,0.02763078175485134,0.6324163675308228,0.3875275454232775
+2025,ndvi,Sentinel-2 SR median of monthly NDVI at 100 m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/historical_environment/ndvi_2025.tif,100.0,-0.1777620017528534,0.7840421795845032,0.4020075946581517
+2026,lulc,Existing Step 60 dataset,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/spatial_database/lulc_2026.tif,100.0,0.0,7.0,4.818439877370274
+2026,ndvi,Existing Step 60 dataset,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/spatial_database/ndvi_2026.tif,100.0,-0.21918295323848724,0.7942638397216797,0.4065654569370937
+2026,built_probability,Existing Step 60 dataset,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/spatial_database/built_probability_2026.tif,100.0,0.02572600357234478,0.6796082258224487,0.38674566960291124

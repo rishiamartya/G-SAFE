@@ -1,0 +1,10 @@
+{
+  "source": "Sentinel-1 GRD",
+  "recent_scenes": 8,
+  "latest_acquisition_utc": "2026-12-06T23:54:26+00:00",
+  "latest_age_hours": 11.912389841111112,
+  "latest_image_id": "S1D_IW_GRDH_1SDV_20261206T235426_20261206T235451_005791_00B25E_2EC1",
+  "latest_orbit": "DESCENDING",
+  "latest_relative_orbit": 150,
+  "flood_extent_generated": false
+}

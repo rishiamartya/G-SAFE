@@ -1,0 +1,16 @@
+{
+  "status": "AI_INTEGRATION_PREFLIGHT_PASS",
+  "model": "qwen2.5:3b",
+  "ollama_available": true,
+  "checks": 29,
+  "passed": 29,
+  "warnings": 0,
+  "failed": 0,
+  "dashboard_modules_expected": 6,
+  "paid_api_required": false,
+  "arbitrary_code_execution": false,
+  "synthetic_analytical_data_created": false,
+  "browser_testing_completed": false,
+  "operational_flood_model_approved": false,
+  "scientific_adoption_hold_preserved": true
+}

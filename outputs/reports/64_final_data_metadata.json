@@ -1,0 +1,34 @@
+{
+  "step": 64,
+  "timestamp": "2026-12-02T07:37:06.139712+00:00",
+  "passed": 23,
+  "warnings": 2,
+  "failed": 0,
+  "rainfall_band_verified": true,
+  "updated_population_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "independent_flood_validation": false,
+  "confirmed_flood_probability": false,
+  "official_river_gauge_connected": false,
+  "river_reach_verified": false,
+  "scientific_adoption_hold_preserved": true,
+  "outstanding": [
+    "Lithology",
+    "Geomorphology",
+    "Official drainage infrastructure",
+    "Official river gauge observations",
+    "Independent flood validation",
+    "Historical environmental harmonisation"
+  ],
+  "status": "CORE_DATA_READY_FOR_EXPERIMENTAL_GEOAI"
+}

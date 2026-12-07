@@ -1,0 +1,63 @@
+{
+  "source": "GPM IMERG V07",
+  "available_images": 271,
+  "latest_interval_start_utc": "2026-12-06T03:30:00+00:00",
+  "age_hours": 32.325303050833334,
+  "windows": [
+    {
+      "window_hours": 3,
+      "observed_intervals": 6,
+      "expected_intervals": 6,
+      "complete": true,
+      "mean_rainfall_mm": 0,
+      "maximum_rainfall_mm": 0,
+      "latest_interval_start_utc": "2026-12-06T03:30:00+00:00"
+    },
+    {
+      "window_hours": 6,
+      "observed_intervals": 11,
+      "expected_intervals": 12,
+      "complete": false,
+      "mean_rainfall_mm": 0,
+      "maximum_rainfall_mm": 0,
+      "latest_interval_start_utc": "2026-12-06T03:30:00+00:00"
+    },
+    {
+      "window_hours": 12,
+      "observed_intervals": 23,
+      "expected_intervals": 24,
+      "complete": false,
+      "mean_rainfall_mm": 0,
+      "maximum_rainfall_mm": 0,
+      "latest_interval_start_utc": "2026-12-06T03:30:00+00:00"
+    },
+    {
+      "window_hours": 24,
+      "observed_intervals": 47,
+      "expected_intervals": 48,
+      "complete": false,
+      "mean_rainfall_mm": 0,
+      "maximum_rainfall_mm": 0,
+      "latest_interval_start_utc": "2026-12-06T03:30:00+00:00"
+    },
+    {
+      "window_hours": 48,
+      "observed_intervals": 95,
+      "expected_intervals": 96,
+      "complete": false,
+      "mean_rainfall_mm": 0,
+      "maximum_rainfall_mm": 0,
+      "latest_interval_start_utc": "2026-12-06T03:30:00+00:00"
+    },
+    {
+      "window_hours": 72,
+      "observed_intervals": 143,
+      "expected_intervals": 144,
+      "complete": false,
+      "mean_rainfall_mm": 0,
+      "maximum_rainfall_mm": 0,
+      "latest_interval_start_utc": "2026-12-06T03:30:00+00:00"
+    }
+  ],
+  "spatial_resolution_m": 11132
+}

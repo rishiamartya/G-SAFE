@@ -1,0 +1,12 @@
+{
+  "status": "PRODUCT_UPGRADE_PREFLIGHT_PASS",
+  "checks": 16,
+  "passed": 16,
+  "failed": 0,
+  "dashboard_modules": 6,
+  "browser_testing_completed": false,
+  "new_model_training": false,
+  "synthetic_analytical_data_created": false,
+  "operational_flood_model_approved": false,
+  "scientific_adoption_hold_preserved": true
+}

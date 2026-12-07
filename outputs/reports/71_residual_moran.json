@@ -1,0 +1,10 @@
+{
+  "moran_I": 0.6505886538702457,
+  "expected_I": -7.13165026387106e-05,
+  "permutation_p_value": 0.001,
+  "permutations": 999,
+  "neighbour_pairs": 49853,
+  "isolated_cells": 31,
+  "weights": "Binary symmetric queen contiguity",
+  "residual_source": "XGB outer-fold predictions"
+}

@@ -1,0 +1,264 @@
+{
+  "step": "03",
+  "timestamp": "2026-12-02T10:35:17.730010+05:30",
+  "passed": 49,
+  "failed": 0,
+  "warnings": 0,
+  "status": "PASS",
+  "boundary_source_year": 2022,
+  "boundary_officially_verified": false,
+  "boundary_adoption": "provisional",
+  "canonical_boundary_directory": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/working_boundaries",
+  "municipal_area_km2": 176.05520498169633,
+  "extended_area_km2": 565.4983501324804,
+  "hourly_weather_records": 86760,
+  "daily_weather_records": 3615,
+  "rainfall_rasters": 21,
+  "checks": [
+    {
+      "check": "Ward identifiers",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "Ward geometry validity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Municipal geometry validity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Extended geometry validity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Municipal area consistency",
+      "status": "PASS",
+      "detail": "176.055205 km2"
+    },
+    {
+      "check": "Saved guwahati_wards",
+      "status": "PASS",
+      "detail": "guwahati_wards.gpkg"
+    },
+    {
+      "check": "Saved guwahati_boundary",
+      "status": "PASS",
+      "detail": "guwahati_boundary.gpkg"
+    },
+    {
+      "check": "Saved guwahati_extended_aoi",
+      "status": "PASS",
+      "detail": "guwahati_extended_aoi.gpkg"
+    },
+    {
+      "check": "Weather variable temperature_2m",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "Weather variable relative_humidity_2m",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "Humidity range",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Weather variable soil_moisture_0_to_7cm",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "soil_moisture_0_to_7cm physical range",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Weather variable soil_moisture_7_to_28cm",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "soil_moisture_7_to_28cm physical range",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Weather variable precipitation",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "precipitation nonnegative",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Weather variable surface_pressure",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "Weather variable wind_speed_10m",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "wind_speed_10m nonnegative",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Weather variable et0_fao_evapotranspiration",
+      "status": "PASS",
+      "detail": "0 missing/nonfinite values"
+    },
+    {
+      "check": "et0_fao_evapotranspiration nonnegative",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid hourly timestamps",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unique hourly timestamps",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Continuous hourly coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Historical year coverage",
+      "status": "PASS",
+      "detail": "2017-01-01 00:00:00 to 2026-11-24 23:00:00"
+    },
+    {
+      "check": "Annual weather records",
+      "status": "PASS",
+      "detail": "10"
+    },
+    {
+      "check": "Spatial rainfall raster count",
+      "status": "PASS",
+      "detail": "21/21"
+    },
+    {
+      "check": "chirps_climatology_2017_2026.tif",
+      "status": "PASS",
+      "detail": "4 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2017.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2018.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2019.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2020.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2021.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2022.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2023.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2024.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2025.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "chirps_monsoon_2026.tif",
+      "status": "PASS",
+      "detail": "5 bands | 7x5 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2017.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2018.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2019.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2020.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2021.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2022.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2023.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2024.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2025.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    },
+    {
+      "check": "gpm_monsoon_2026.tif",
+      "status": "PASS",
+      "detail": "3 bands | 4x3 | EPSG:32646"
+    }
+  ]
+}

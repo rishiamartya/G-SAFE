@@ -1,0 +1,14 @@
+dataset,source,path,municipal_population_estimate,status,features,unassigned_features
+worldpop_2017,WorldPop GP 100m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/exposure/worldpop_2017.tif,867302.3145086765,AVAILABLE,,
+worldpop_2018,WorldPop GP 100m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/exposure/worldpop_2018.tif,891713.7568782568,AVAILABLE,,
+worldpop_2019,WorldPop GP 100m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/exposure/worldpop_2019.tif,906017.026887536,AVAILABLE,,
+worldpop_2020,WorldPop GP 100m,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/exposure/worldpop_2020.tif,907361.2603099346,AVAILABLE,,
+ghs_population_2025,GHSL GHS-POP R2023A,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/exposure/ghs_population_2025.tif,1480937.4251440796,AVAILABLE,,
+buildings,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/buildings.gpkg,,AVAILABLE,2295.0,0.0
+healthcare,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/healthcare.gpkg,,AVAILABLE,580.0,0.0
+education,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/education.gpkg,,AVAILABLE,118.0,0.0
+emergency_services,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/emergency_services.gpkg,,AVAILABLE,9.0,0.0
+shelter_candidates,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/shelter_candidates.gpkg,,AVAILABLE,14.0,0.0
+transport_facilities,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/transport_facilities.gpkg,,AVAILABLE,19.0,0.0
+essential_services,OpenStreetMap contributors,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/essential_services.gpkg,,AVAILABLE,242.0,0.0
+building_coverage_pct,Derived OSM footprint coverage,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/exposure_database/building_coverage_pct.tif,,AVAILABLE,,

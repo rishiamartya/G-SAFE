@@ -1,0 +1,33 @@
+{
+  "method_version": "pilot-v1",
+  "status": "pilot",
+  "interpretation": "Candidate open-water flood extent. Independent spatial validation pending.",
+  "source_radar": "COPERNICUS/S1_GRD",
+  "source_permanent_water": "JRC/GSW1_4/GlobalSurfaceWater",
+  "source_elevation": "USGS/SRTMGL1_003",
+  "grid": {
+    "crs": "EPSG:32646",
+    "pixel_spacing_m": 10
+  },
+  "minimum_reference_count": 3,
+  "maximum_slope_degrees": 5,
+  "minimum_connected_pixels": 8,
+  "sensitivity_margins_db": [
+    0.75,
+    1.5,
+    2.25
+  ],
+  "bands": [
+    "radar_observed",
+    "mappable",
+    "flood_loose",
+    "flood_nominal",
+    "flood_strict"
+  ],
+  "limitations": [
+    "Static persistent-water mask represents the JRC product period, 1984\u20132021.",
+    "The DEM and auxiliary water grid have approximately 30 m native spacing.",
+    "Radar shadow, layover, wind roughening and urban double bounce can confound open-water change.",
+    "Dry holdouts measure apparent false alarms and have no independent flood labels."
+  ]
+}

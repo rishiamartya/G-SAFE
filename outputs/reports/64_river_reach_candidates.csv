@@ -1,0 +1,10 @@
+requested_latitude,requested_longitude,returned_latitude,returned_longitude,median_discharge_m3s,maximum_discharge_m3s,plausible_large_river_candidate,river_reach_verified
+26.19,91.7,26.175003,91.67502,3410.93,4314.19,True,False
+26.195,91.71,26.175003,91.725006,0.23,2.84,False,False
+26.2,91.72,26.225006,91.725006,3410.93,4314.19,True,False
+26.2,91.73,26.225006,91.725006,3410.93,4314.19,True,False
+26.205,91.74,26.225006,91.725006,3410.93,4314.19,True,False
+26.205,91.75,26.225006,91.775024,3403.08,4314.19,True,False
+26.21,91.76,26.225006,91.775024,3403.08,4314.19,True,False
+26.215,91.77,26.225006,91.775024,3403.08,4314.19,True,False
+26.22,91.78,26.225006,91.775024,3403.08,4314.19,True,False

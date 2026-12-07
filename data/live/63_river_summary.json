@@ -1,0 +1,12 @@
+{
+  "source": "Open-Meteo GloFAS",
+  "requested_latitude": 26.19,
+  "requested_longitude": 91.74,
+  "returned_latitude": 26.175003,
+  "returned_longitude": 91.725006,
+  "units": "m3/s",
+  "official_gauge": false,
+  "river_reach_verified": false,
+  "maximum_period_discharge": 2.84,
+  "retrieved_at_utc": "2026-12-07T11:38:04.807719+00:00"
+}

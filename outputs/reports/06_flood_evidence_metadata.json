@@ -1,0 +1,22 @@
+{
+  "step": "05-06",
+  "timestamp": "2026-12-02T10:40:48.097000+05:30",
+  "status": "EXPERIMENTAL_EVIDENCE_COMPLETE",
+  "acquisitions_processed": 279,
+  "years": 10,
+  "wards": 60,
+  "municipal_raster_area_km2": 176.053,
+  "radar_observed_area_km2": 176.053,
+  "mappable_area_km2": 111.8679,
+  "unmappable_area_km2": 64.1851,
+  "historical_nominal_union_km2": 6.4247000000000005,
+  "repeated_detection_area_km2": 5.6302,
+  "area_with_30_plus_observations_km2": 111.8679,
+  "classification": "experimental SAR flood candidates",
+  "recurrence_definition": "candidate detections divided by mappable observations",
+  "confirmed_flood_extent": false,
+  "supervised_training_labels_approved": false,
+  "previous_adoption_hold_preserved": true,
+  "independent_validation_completed": false,
+  "output_directory": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/06_flood_recurrence"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "EXPERIMENTAL_GROUND_INTELLIGENCE_READY",
+  "input_evidence_records": 85,
+  "excluded_or_mixed_context_records": 1,
+  "deduplicated_candidate_incidents": 74,
+  "mapped_candidate_incidents": 35,
+  "distinct_mapped_localities": 10,
+  "dated_geocoded_candidates": 11,
+  "satellite_comparison_records": 33,
+  "same_day_comparison_records": 24,
+  "same_day_detection_present_records": 0,
+  "comparison_failures": 0,
+  "search_radii_m": [
+    100,
+    250,
+    500
+  ],
+  "temporal_screening_days": 1,
+  "precise_flood_locations_verified": false,
+  "independent_flood_validation": false,
+  "news_archive_complete": false,
+  "automated_news_refresh_configured": false,
+  "scientific_adoption_hold_preserved": true,
+  "synthetic_data_created": false,
+  "new_downloads": false,
+  "elapsed_seconds": 0.57
+}

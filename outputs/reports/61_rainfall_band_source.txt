@@ -1,0 +1,62 @@
+235: if failed:
+236:     raise RuntimeError(
+237:         f"Incomplete rainfall years: {failed}"
+238:     )
+239: 
+240: # Ten-season CHIRPS climatology
+241: annual_images = []
+242: 
+243: for year in tqdm(HISTORICAL_YEARS, desc="STEP 03_02 | Validate rainfall grids", unit="year"):
+244: 
+245:     annual = chirps.filterDate(
+246:         f"{year}-06-01",
+247:         f"{year}-10-01"
+248:     ).sum()
+249: 
+250:     annual_images.append(
+251:         annual.rename("rainfall")
+253: 
+254: collection = ee.ImageCollection.fromImages(
+255:     annual_images
+256: )
+257: 
+258: climatology = ee.Image.cat([
+259:     collection.mean().rename("mean_monsoon_mm"),
+260:     collection.reduce(
+261:         ee.Reducer.stdDev()
+262:     ).rename("monsoon_stddev_mm"),
+263:     collection.max().rename("maximum_monsoon_mm"),
+264:     collection.min().rename("minimum_monsoon_mm")
+265: ]).clip(aoi)
+266: 
+267: download(
+268:     climatology,
+269:     folder / "chirps_climatology_2017_2026.tif",
+270:     5566,
+271:     4
+272: )
+273: 
+274: metadata = {
+275:     "years": list(range(2017, 2027)),
+276:     "season": "June-September",
+277:     "timezone": "UTC",
+278:     "chirps": {
+279:         "collection": "UCSB-CHG/CHIRPS/DAILY",
+280:         "export_scale_m": 5566,
+293:             "monsoon_rainfall_mm",
+294:             "maximum_intensity_mm_per_hour",
+295:             "mean_intensity_mm_per_hour"
+296:         ]
+297:     },
+298:     "climatology_bands": [
+299:         "mean_monsoon_mm",
+300:         "monsoon_stddev_mm",
+301:         "maximum_monsoon_mm",
+302:         "minimum_monsoon_mm"
+303:     ]
+304: }
+305: 
+306: (REPORTS / "03_02_rainfall_metadata.json").write_text(
+307:     json.dumps(metadata, indent=2)
+308: )
+309: 

@@ -1,0 +1,19 @@
+{
+  "status": "GROUND_EVIDENCE_REVIEW_READY",
+  "relevant_articles": 13,
+  "articles_processed": 13,
+  "articles_with_publication_dates": 13,
+  "contextual_evidence_candidates": 85,
+  "candidates_with_proposed_dates": 23,
+  "unique_candidate_localities": 25,
+  "unique_proposed_dates": 6,
+  "gazetteer_files_available": 1,
+  "temporal_match_pairs": 22,
+  "same_day_match_pairs": 17,
+  "verified_flood_incidents": 0,
+  "spatial_validation_completed": false,
+  "independent_flood_validation": false,
+  "scientific_adoption_hold_preserved": true,
+  "new_downloads": false,
+  "synthetic_data_created": false
+}

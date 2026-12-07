@@ -1,0 +1,25 @@
+{
+  "latitude": 26.148097123696093,
+  "longitude": 91.75484399228516,
+  "start": "2017-01-01 00:00:00",
+  "end": "2026-11-24 23:00:00",
+  "hourly_records": 86760,
+  "daily_records": 3615,
+  "timezone": "Asia/Kolkata",
+  "variable_sources": {
+    "era5_land": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "soil_moisture_0_to_7cm",
+      "soil_moisture_7_to_28cm"
+    ],
+    "era5": [
+      "precipitation",
+      "surface_pressure",
+      "wind_speed_10m",
+      "et0_fao_evapotranspiration"
+    ]
+  },
+  "wind_speed_unit": "km/h",
+  "missing_values": 0
+}

@@ -1,0 +1,30 @@
+{
+  "step": 61,
+  "timestamp": "2026-12-02T12:29:53.567073+05:30",
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "expected_environment_layers": 30,
+  "available_environment_layers": 30,
+  "failures": [],
+  "resolution_m": 100,
+  "rainfall_band_status": "SOURCE_REVIEW_REQUIRED",
+  "drainage_density_window_m": 1100,
+  "drainage_density_units": "km/km2",
+  "drainage_source": "Current OSM network",
+  "outstanding": [
+    "Lithology",
+    "Geomorphology",
+    "Official drainage network"
+  ],
+  "status": "ENVIRONMENT_ARCHIVE_COMPLETE"
+}

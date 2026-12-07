@@ -1,0 +1,11 @@
+scenario_id,year,scenario_type,raster_path,detection_band,mappable_band,confirmed_flood_extent,simultaneous_inundation,forecast
+ANNUAL_2017,2017,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2017.tif,3,2,False,False,False
+ANNUAL_2018,2018,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2018.tif,3,2,False,False,False
+ANNUAL_2019,2019,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2019.tif,3,2,False,False,False
+ANNUAL_2020,2020,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2020.tif,3,2,False,False,False
+ANNUAL_2021,2021,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2021.tif,3,2,False,False,False
+ANNUAL_2022,2022,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2022.tif,3,2,False,False,False
+ANNUAL_2023,2023,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2023.tif,3,2,False,False,False
+ANNUAL_2024,2024,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2024.tif,3,2,False,False,False
+ANNUAL_2025,2025,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2025.tif,3,2,False,False,False
+ANNUAL_2026,2026,Historical monsoon candidate union,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/historical/05_02_candidate_archive/05_02_annual_union_2026.tif,3,2,False,False,False

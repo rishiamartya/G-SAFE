@@ -1,0 +1,17 @@
+{
+  "historical_events": 279,
+  "rainfall_matching_complete": true,
+  "recurrence_band": 4,
+  "jpg_files": 84,
+  "pdf_files": 84,
+  "paired_figures": 84,
+  "engine_exit_code": 0,
+  "dpi": 900,
+  "font": "DejaVu Sans",
+  "new_downloads": false,
+  "models_retrained": false,
+  "synthetic_data_created": false,
+  "scientific_adoption_hold_preserved": true,
+  "visual_review_required": true,
+  "elapsed_minutes": 5.47
+}

@@ -1,0 +1,7 @@
+window_hours,observed_intervals,expected_intervals,complete,mean_rainfall_mm,maximum_rainfall_mm,latest_interval_start_utc
+3,6,6,True,0,0,2026-12-06T03:30:00+00:00
+6,11,12,False,0,0,2026-12-06T03:30:00+00:00
+12,23,24,False,0,0,2026-12-06T03:30:00+00:00
+24,47,48,False,0,0,2026-12-06T03:30:00+00:00
+48,95,96,False,0,0,2026-12-06T03:30:00+00:00
+72,143,144,False,0,0,2026-12-06T03:30:00+00:00

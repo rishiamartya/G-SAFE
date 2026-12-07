@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-01T23:38:32.846216+05:30",
+  "sources": [
+    {
+      "url": "https://dpns.assam.gov.in/sites/default/files/swf_utility_folder/departments/directorate_printing_uneecopscloud_com_oid_3/menu/document/no._30_gcl_02-2022-153_dated_24-01-22.pdf",
+      "publication_date": "2022-01-24",
+      "acquisition_or_event_date": null,
+      "suitability": "GMC statutory 60-ward notification. Geometry comparison remains provisional.",
+      "reuse_license": "No explicit geospatial reuse license verified. Used as documentary evidence.",
+      "status": "unavailable",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://nesac.gov.in/assets/resources/2024/11/NEWSLETTER-October_compressed.pdf",
+      "publication_date": "2024-10",
+      "acquisition_or_event_date": "2024-08-05",
+      "suitability": "City-scale EOS-04 flood and road-buffer map reproduced in an official bulletin. GIS layer unavailable here.",
+      "reuse_license": "No explicit geospatial reuse license verified. Used as documentary evidence.",
+      "status": "cached",
+      "path": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/2024_nesac_guwahati_event.pdf",
+      "sha256": "92f83fb486e08a2bcbaeab04e781bcdc0d9e7058cc4413c15109e37e6aa4fe69"
+    },
+    {
+      "url": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/menu/document/assam_flood_memorandum_2024_.pdf",
+      "publication_date": null,
+      "acquisition_or_event_date": "2024",
+      "suitability": "Assam district and event summaries. Suitable for event context.",
+      "reuse_license": "No explicit geospatial reuse license verified. Used as documentary evidence.",
+      "status": "unavailable",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://ndem.nrsc.gov.in/documents/Disaster_Document/2025/AS/asflood50dsc3105_25092025/asflood50dsc3105_25092025_map.pdf",
+      "publication_date": "2025-11-07",
+      "acquisition_or_event_date": "2025-05-31 to 2025-09-25",
+      "suitability": "Multisensor cumulative state map. Unsuitable as a single-date pixel benchmark.",
+      "reuse_license": "No explicit geospatial reuse license verified. Used as documentary evidence.",
+      "status": "cached",
+      "path": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/2025_nrsc_cumulative_assam_inundation.pdf",
+      "sha256": "411488c2958bf793f7867e6aada2fb8362e8a7532a897a0c191fe14d9af28a24"
+    },
+    {
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2909_UFCYF8.pdf?source=lsapps",
+      "publication_date": "2026-08-05",
+      "acquisition_or_event_date": "2025 and 2026 through 2026-07-28",
+      "suitability": "Official evidence of Assam flood product dissemination to ASDMA. No local GIS layers are enclosed.",
+      "reuse_license": "No explicit geospatial reuse license verified. Used as documentary evidence.",
+      "status": "cached",
+      "path": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/2026_parliament_isro_flood_products.pdf",
+      "sha256": "5b8c0419c5d3bdf8422626b5eebd51785648acbd247b0804c8c1a24715a19df2"
+    }
+  ]
+}

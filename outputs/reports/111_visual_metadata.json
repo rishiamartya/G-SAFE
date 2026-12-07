@@ -1,0 +1,28 @@
+{
+  "status": "VISUAL_INTELLIGENCE_PREFLIGHT_PASS",
+  "checks": {
+    "vision_model_available": true,
+    "catalogue_created": true,
+    "dashboard_import": true,
+    "invalid_severity_rejected": true,
+    "uncertain_scene_unassessable": true,
+    "chatbot_query_available": true,
+    "visual_navigation": true
+  },
+  "passed": 7,
+  "failed": 0,
+  "photographic_source_candidates": 19,
+  "dashboard_modules": 7,
+  "processed_photographs": 0,
+  "reviewed_accepted_photographs": 0,
+  "verified_mapped_photographs": 0,
+  "same_day_temporal_matches": 0,
+  "independent_validation_completed": false,
+  "calibrated_water_depth_available": false,
+  "operational_severity_model_approved": false,
+  "real_image_inference_test_completed": false,
+  "browser_testing_completed": false,
+  "synthetic_flood_data_created": false,
+  "getty_images_downloaded": false,
+  "scientific_adoption_hold_preserved": true
+}

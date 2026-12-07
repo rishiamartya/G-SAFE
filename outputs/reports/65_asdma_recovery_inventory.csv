@@ -1,0 +1,5 @@
+source_url,status,error
+https://asdma.gov.in/index.htm,ACCESS_UNRESOLVED,"HTTPSConnectionPool(host='asdma.gov.in', port=443): Max retries exceeded with url: /index.htm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)')))"
+https://www.asdma.gov.in/,ACCESS_UNRESOLVED,"HTTPSConnectionPool(host='www.asdma.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)')))"
+https://www.onlineasdma.assam.gov.in/,ACCESS_UNRESOLVED,"HTTPSConnectionPool(host='www.onlineasdma.assam.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.onlineasdma.assam.gov.in'. (_ssl.c:1082)"")))"
+https://asdma.assam.gov.in/information-services/assam-flood-report-0,ACCESS_UNRESOLVED,404 Client Error: Not Found for url: https://asdma.assam.gov.in/information-services/assam-flood-report-0

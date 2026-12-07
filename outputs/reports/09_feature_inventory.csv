@@ -1,0 +1,26 @@
+feature,source,role,analysis_resolution_m,municipal_valid_pct,minimum,maximum
+elevation_m,SRTM 30 m,predictor,100,100.0,42.75,285.739990234375
+slope_deg,SRTM terrain derivative,predictor,100,100.0,0.029999999329447746,40.79999923706055
+aspect_sin,SRTM aspect sine,predictor,100,100.0,-0.9938883781433105,0.9906055927276611
+aspect_cos,SRTM aspect cosine,predictor,100,100.0,-0.9962202310562134,1.0
+terrain_ruggedness_m,SRTM local elevation standard deviation,predictor,100,100.0,0.048284273594617844,21.103384017944336
+curvature_proxy,SRTM discrete Laplacian approximation,predictor,100,100.0,-0.014511111192405224,0.01598888821899891
+upstream_area_km2,MERIT Hydro upstream drainage area,predictor,100,100.0,0.007684245239943266,181.61685180664062
+hand_m,MERIT Hydro height above nearest drainage,predictor,100,100.0,0.0,207.99400329589844
+twi_proxy,MERIT Hydro upstream area and SRTM slope,predictor,100,100.0,4.723073959350586,19.325464248657227
+log_spi_proxy,MERIT Hydro upstream area and SRTM slope,predictor,100,100.0,0.22713644802570343,12.266401290893555
+lulc_2026,Dynamic World 2026 modal land cover,predictor,100,100.0,0.0,7.0
+built_probability_2026,Dynamic World mean built-class probability,predictor,100,100.0,0.02572600357234478,0.6796082258224487
+ndvi_2026,"Sentinel-2 median of monthly NDVI composites, 2026",predictor,100,100.0,-0.21918295323848724,0.7942638397216797
+soil_texture,OpenLandMap USDA surface soil texture,predictor,100,98.57499716134893,4.0,7.0
+surface_water_occurrence,JRC Global Surface Water 1984–2021,supplementary_water_evidence,100,9.770636993300784,0.0,97.3780517578125
+mean_monsoon_rainfall_mm,CHIRPS 2017–2026 monsoon climatology,predictor,100,100.0,833.32421875,1042.6634521484375
+distance_to_roads_m,Current OSM roads network,predictor,100,100.0,0.0,1100.0
+roads_network_occupancy_pct,"Current OSM roads, 1.1 km window",predictor,100,100.0,0.0,100.0
+distance_to_drainage_m,Current OSM drainage network,predictor,100,100.0,0.0,2765.86328125
+drainage_network_occupancy_pct,"Current OSM drainage, 1.1 km window",predictor,100,100.0,0.0,33.05785369873047
+distance_to_rivers_m,Current OSM rivers network,predictor,100,100.0,0.0,4201.1904296875
+rivers_network_occupancy_pct,"Current OSM rivers, 1.1 km window",predictor,100,100.0,0.0,22.314050674438477
+historical_detection_frequency_pct,"Experimental Sentinel-1 candidates, 2017–2026",descriptive_evidence_only,100,85.77835812421937,0.0,37.774192810058594
+historical_valid_pixel_observations,Sentinel-1 mappable pixel-observation count,observation_support,100,100.0,0.0,27900.0
+historical_candidate_pixel_observations,Sentinel-1 candidate pixel-observation count,descriptive_evidence_only,100,100.0,0.0,10539.0

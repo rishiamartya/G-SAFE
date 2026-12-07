@@ -1,0 +1,56 @@
+dataset,status,detail,source,path,observed_days,expected_days,monsoon_days
+PERSIANN 2017,ACQUIRED,365/365 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2017.tif,365.0,365.0,122.0
+PERSIANN 2018,ACQUIRED,365/365 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2018.tif,365.0,365.0,122.0
+PERSIANN 2019,ACQUIRED,365/365 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2019.tif,365.0,365.0,122.0
+PERSIANN 2020,ACQUIRED,366/366 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2020.tif,366.0,366.0,122.0
+PERSIANN 2021,PARTIAL_PERIOD,364/365 days; monsoon 121/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2021.tif,364.0,365.0,121.0
+PERSIANN 2022,ACQUIRED,365/365 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2022.tif,365.0,365.0,122.0
+PERSIANN 2023,ACQUIRED,365/365 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2023.tif,365.0,365.0,122.0
+PERSIANN 2024,ACQUIRED,366/366 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2024.tif,366.0,366.0,122.0
+PERSIANN 2025,ACQUIRED,365/365 days; monsoon 122/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2025.tif,365.0,365.0,122.0
+PERSIANN 2026,PARTIAL_PERIOD,212/365 days; monsoon 61/122,NOAA PERSIANN-CDR,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/persiann_cdr/persiann_2026.tif,212.0,365.0,61.0
+ESRI LULC 2017,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2018,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2019,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2020,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2021,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2022,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2023,FAILED,The truth value of an array with more than one element is ambiguous. Use a.any() or a.all(),,,,,
+ESRI LULC 2024,UNAVAILABLE,No published STAC items,,,,,
+ESRI LULC 2025,UNAVAILABLE,No published STAC items,,,,,
+ESRI LULC 2026,UNAVAILABLE,No published STAC items,,,,,
+NRSC flood catalog,CATALOG_DISCOVERED,312 Assam coverages,https://bhuvan-gp1.nrsc.gov.in/bhuvan,,,,
+flood:AS_2025_05_06_18,FAILED,"flood_AS_2025_05_06_18.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:AS_2025_07_04_10,ACQUIRED_REVIEW_REQUIRED,Official raster subset; class semantics and coverage require verification,NRSC / ISRO,/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_AS_2025_07_04_10.tif,,,
+flood:AS_2025_07_06_18,FAILED,"flood_AS_2025_07_06_18.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:As_2026_04_06_06,FAILED,'/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_As_2026_04_06_06.tif.part' not recognized as being in a supported file format.,,,,,
+flood:as_2017_03_06,FAILED,"flood_as_2017_03_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_04_07,FAILED,'/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_as_2017_04_07.tif.part' not recognized as being in a supported file format.,,,,,
+flood:as_2017_06-07_06,FAILED,"flood_as_2017_06-07_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_07_07,FAILED,"flood_as_2017_07_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_09_06,FAILED,'/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_as_2017_09_06.tif.part' not recognized as being in a supported file format.,,,,,
+flood:as_2017_09_07,FAILED,'/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_as_2017_09_07.tif.part' not recognized as being in a supported file format.,,,,,
+flood:as_2017_10_09,FAILED,"flood_as_2017_10_09.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_12_07,FAILED,"flood_as_2017_12_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_12_08,FAILED,"flood_as_2017_12_08.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_13_06,FAILED,'/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_as_2017_13_06.tif.part' not recognized as being in a supported file format.,,,,,
+flood:as_2017_14-15_07,FAILED,"flood_as_2017_14-15_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_14_07,FAILED,"flood_as_2017_14_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_15_06,FAILED,"flood_as_2017_15_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_15_08,FAILED,"flood_as_2017_15_08.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_16-17_07,FAILED,"flood_as_2017_16-17_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_18_06,FAILED,"flood_as_2017_18_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_18_08,FAILED,"flood_as_2017_18_08.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_19_07,FAILED,"flood_as_2017_19_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_19_08,FAILED,"flood_as_2017_19_08.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_20_06,FAILED,"flood_as_2017_20_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_20_06_05,FAILED,"flood_as_2017_20_06_05.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_22_07,FAILED,"flood_as_2017_22_07.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_22_08,FAILED,"flood_as_2017_22_08.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_23_06,FAILED,"flood_as_2017_23_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_25_06,FAILED,'/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/authentic_sources/nrsc_flood/flood_as_2017_25_06.tif.part' not recognized as being in a supported file format.,,,,,
+flood:as_2017_28_06,FAILED,"flood_as_2017_28_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_29_08,FAILED,"flood_as_2017_29_08.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2017_30_06,FAILED,"flood_as_2017_30_06.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2018_01_09,FAILED,"flood_as_2018_01_09.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,
+flood:as_2018_03_08_18,FAILED,"flood_as_2018_03_08_18.tif.part: MissingRequired:TIFF directory is missing required ""Colormap"" field",,,,,

@@ -1,0 +1,8 @@
+stage,url,error
+gdelt,Guwahati flood,429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Guwahati+flood&mode=artlist&format=json&maxrecords=250&timespan=3months
+gdelt,Guwahati waterlogging,429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Guwahati+waterlogging&mode=artlist&format=json&maxrecords=250&timespan=3months
+gdelt,"Guwahati ""flash flood""",429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Guwahati+%22flash+flood%22&mode=artlist&format=json&maxrecords=250&timespan=3months
+sitemap,https://assamtribune.com/sitemap.xml,404 Client Error: Not Found for url: https://assamtribune.com/sitemap.xml
+sitemap,https://nenow.in/sitemap.xml,Redirect requires source review: https://nenow.in/sitemap_index.xml
+sitemap,https://www.eastmojo.com/sitemap.xml,Robots permission unavailable or denied
+article,https://www.guwahatiplus.com/storage/app/public/e_papers/178/vol-10-issue-34.pdf#page=2,PDF requires separate review

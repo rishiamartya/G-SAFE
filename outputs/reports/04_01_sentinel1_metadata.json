@@ -1,0 +1,43 @@
+{
+  "collection": "COPERNICUS/S1_GRD",
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "reference_months": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "monsoon_months": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "polarisation": [
+    "VV",
+    "VH"
+  ],
+  "instrument_mode": "IW",
+  "nominal_pixel_spacing_m": 10,
+  "total_scenes": 577,
+  "total_orbit_date_acquisitions": 557,
+  "reference_acquisitions": 278,
+  "monsoon_acquisitions": 279,
+  "monsoon_without_same_year_reference": 0,
+  "orbit_groups": [
+    "ASCENDING_41",
+    "DESCENDING_150",
+    "DESCENDING_77"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "BharatAtlas / OpenCity",
+  "url": "https://bharatlas.com/api/dl/admin/wards-guwahati/wards_guwahati.geojson",
+  "license": "CC0-1.0",
+  "boundary_year": 2022,
+  "ward_features": 60,
+  "area_km2": 176.05520498169636,
+  "reference_area_km2": 176.06,
+  "area_discrepancy_percent": 0.0027235137473810935,
+  "buffer_m": 5000,
+  "administrative_verification": "pending"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "NEWS_DISCOVERY_COMPLETE",
+  "historical_queries": 960,
+  "failed_queries": 498,
+  "unique_news_records": 203,
+  "direct_seed_references": 10,
+  "direct_metadata_extracted": 9,
+  "records_with_rss_publication_date": 193,
+  "image_references_available": 9,
+  "verified_flood_incidents": 0,
+  "geocoding_completed": false,
+  "archive_completeness_verified": false,
+  "independent_flood_validation": false,
+  "synthetic_data_created": false,
+  "images_downloaded": false,
+  "elapsed_minutes": 28.58
+}

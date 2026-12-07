@@ -1,0 +1,25 @@
+{
+  "status": "CANDIDATE_EXTRACTION_COMPLETE",
+  "input_news_records": 203,
+  "articles_retrieved": 7,
+  "retrieval_status_counts": {
+    "HTTP_FAILURE": 106,
+    "IRRELEVANT_DISCOVERY": 89,
+    "ARTICLE_RETRIEVED": 7,
+    "UNRESOLVED_RSS_URL": 1
+  },
+  "relevance_status_counts": {
+    "UNVERIFIED": 196,
+    "INCIDENT_CANDIDATES_EXTRACTED": 7
+  },
+  "gazetteer_records": 100,
+  "incident_candidates": 35,
+  "candidates_with_explicit_dates": 0,
+  "unresolved_articles": 196,
+  "verified_flood_incidents": 0,
+  "incident_deduplication_completed": false,
+  "location_manually_verified": false,
+  "independent_flood_validation": false,
+  "synthetic_data_created": false,
+  "elapsed_minutes": 4.46
+}

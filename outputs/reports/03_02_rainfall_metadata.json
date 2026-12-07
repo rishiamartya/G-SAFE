@@ -1,0 +1,42 @@
+{
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "season": "June-September",
+  "timezone": "UTC",
+  "chirps": {
+    "collection": "UCSB-CHG/CHIRPS/DAILY",
+    "export_scale_m": 5566,
+    "bands": [
+      "monsoon_rainfall_mm",
+      "maximum_daily_rainfall_mm",
+      "mean_daily_rainfall_mm",
+      "rainy_days_ge_2.5mm",
+      "heavy_rainfall_days_ge_64.5mm"
+    ]
+  },
+  "gpm": {
+    "collection": "NASA/GPM_L3/IMERG_V07",
+    "export_scale_m": 11132,
+    "bands": [
+      "monsoon_rainfall_mm",
+      "maximum_intensity_mm_per_hour",
+      "mean_intensity_mm_per_hour"
+    ]
+  },
+  "climatology_bands": [
+    "mean_monsoon_mm",
+    "monsoon_stddev_mm",
+    "maximum_monsoon_mm",
+    "minimum_monsoon_mm"
+  ]
+}

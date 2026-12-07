@@ -1,0 +1,540 @@
+{
+    "project": "FloodWatch Guwahati",
+    "step": "01_01",
+    "timestamp": "2026-12-02T10:31:50.745977+05:30",
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 17.0.0 (clang-1700.6.4.2)]",
+    "project_root": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch",
+    "passed": 78,
+    "failed": 0,
+    "warnings": 1,
+    "checks": [
+        {
+            "category": "System",
+            "name": "Operating system",
+            "status": "PASS",
+            "detail": "macOS-15.8.1-arm64-arm-64bit-Mach-O"
+        },
+        {
+            "category": "System",
+            "name": "Python version",
+            "status": "PASS",
+            "detail": "3.14.6"
+        },
+        {
+            "category": "System",
+            "name": "Python executable",
+            "status": "PASS",
+            "detail": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/.venv/bin/python"
+        },
+        {
+            "category": "System",
+            "name": "Project directory",
+            "status": "PASS",
+            "detail": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch"
+        },
+        {
+            "category": "System",
+            "name": "Virtual environment",
+            "status": "PASS",
+            "detail": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/.venv"
+        },
+        {
+            "category": "System",
+            "name": "Available disk space",
+            "status": "PASS",
+            "detail": "29.26 GB"
+        },
+        {
+            "category": "Packages",
+            "name": "ee",
+            "status": "PASS",
+            "detail": "1.7.53"
+        },
+        {
+            "category": "Packages",
+            "name": "geemap",
+            "status": "PASS",
+            "detail": "0.39.0"
+        },
+        {
+            "category": "Packages",
+            "name": "geopandas",
+            "status": "PASS",
+            "detail": "1.2.0"
+        },
+        {
+            "category": "Packages",
+            "name": "pandas",
+            "status": "PASS",
+            "detail": "3.1.2"
+        },
+        {
+            "category": "Packages",
+            "name": "numpy",
+            "status": "PASS",
+            "detail": "2.5.5"
+        },
+        {
+            "category": "Packages",
+            "name": "rasterio",
+            "status": "PASS",
+            "detail": "1.5.2"
+        },
+        {
+            "category": "Packages",
+            "name": "shapely",
+            "status": "PASS",
+            "detail": "2.2.0"
+        },
+        {
+            "category": "Packages",
+            "name": "pyproj",
+            "status": "PASS",
+            "detail": "3.8.0"
+        },
+        {
+            "category": "Packages",
+            "name": "scipy",
+            "status": "PASS",
+            "detail": "1.18.1"
+        },
+        {
+            "category": "Packages",
+            "name": "osmnx",
+            "status": "PASS",
+            "detail": "2.2.0"
+        },
+        {
+            "category": "Packages",
+            "name": "requests",
+            "status": "PASS",
+            "detail": "2.34.2"
+        },
+        {
+            "category": "Packages",
+            "name": "sklearn",
+            "status": "PASS",
+            "detail": "1.9.1"
+        },
+        {
+            "category": "Packages",
+            "name": "xgboost",
+            "status": "PASS",
+            "detail": "3.4.1"
+        },
+        {
+            "category": "Packages",
+            "name": "shap",
+            "status": "PASS",
+            "detail": "0.54.1"
+        },
+        {
+            "category": "Packages",
+            "name": "matplotlib",
+            "status": "PASS",
+            "detail": "3.11.2"
+        },
+        {
+            "category": "Packages",
+            "name": "seaborn",
+            "status": "PASS",
+            "detail": "0.13.2"
+        },
+        {
+            "category": "Packages",
+            "name": "plotly",
+            "status": "PASS",
+            "detail": "7.2.0"
+        },
+        {
+            "category": "Packages",
+            "name": "folium",
+            "status": "PASS",
+            "detail": "1.0.0"
+        },
+        {
+            "category": "Packages",
+            "name": "streamlit",
+            "status": "PASS",
+            "detail": "1.67.0"
+        },
+        {
+            "category": "Packages",
+            "name": "streamlit_folium",
+            "status": "PASS",
+            "detail": "0.28.1"
+        },
+        {
+            "category": "Packages",
+            "name": "pydeck",
+            "status": "PASS",
+            "detail": "0.9.3"
+        },
+        {
+            "category": "Packages",
+            "name": "pyarrow",
+            "status": "PASS",
+            "detail": "26.0.1"
+        },
+        {
+            "category": "Packages",
+            "name": "PIL",
+            "status": "PASS",
+            "detail": "13.0.0"
+        },
+        {
+            "category": "Packages",
+            "name": "cv2",
+            "status": "PASS",
+            "detail": "Import successful"
+        },
+        {
+            "category": "Packages",
+            "name": "tqdm",
+            "status": "PASS",
+            "detail": "4.70.1"
+        },
+        {
+            "category": "Earth Engine",
+            "name": "Authentication and server connection",
+            "status": "PASS",
+            "detail": "floodwatch-guwahati-516416"
+        },
+        {
+            "category": "Earth Engine",
+            "name": "Sentinel-1 catalogue access",
+            "status": "PASS",
+            "detail": "21 intersecting scenes"
+        },
+        {
+            "category": "Configuration",
+            "name": "Historical years",
+            "status": "PASS",
+            "detail": "[2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]"
+        },
+        {
+            "category": "Configuration",
+            "name": "Monsoon months",
+            "status": "PASS",
+            "detail": "[6, 7, 8, 9]"
+        },
+        {
+            "category": "Configuration",
+            "name": "Projected CRS",
+            "status": "PASS",
+            "detail": "EPSG:32646"
+        },
+        {
+            "category": "Configuration",
+            "name": "Geographic CRS",
+            "status": "PASS",
+            "detail": "EPSG:4326"
+        },
+        {
+            "category": "Configuration",
+            "name": "Flood mapping resolution",
+            "status": "PASS",
+            "detail": "10 m"
+        },
+        {
+            "category": "Directories",
+            "name": "scripts",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "data/raw",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "data/processed",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "data/historical",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "data/live",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "outputs/maps",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "outputs/charts",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "outputs/reports",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "outputs/models",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Directories",
+            "name": "outputs/logs",
+            "status": "PASS",
+            "detail": "Present"
+        },
+        {
+            "category": "Scripts",
+            "name": "01_01_project_reverification.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "01_verify_environment.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "02_study_area.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "03_01_meteorological_data.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "03_02_spatial_rainfall.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "04_01_sentinel1_inventory.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "04_02_radar_preparation.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_01_01_reference_comparison.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_01_02_pilot_visual_check.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_01_03_official_reference_documents.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_01_04_copernicus_flood_references.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_01_historical_flood_pilot.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_02_historical_flood_archive.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_03_01_vh_darkness_ablation.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_03_historical_flood_qc.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Scripts",
+            "name": "05_04_optical_reference_screen.py",
+            "status": "PASS",
+            "detail": "Valid syntax"
+        },
+        {
+            "category": "Inventory",
+            "name": "data/raw",
+            "status": "PASS",
+            "detail": "137 files | 0.070 GB"
+        },
+        {
+            "category": "Inventory",
+            "name": "data/processed",
+            "status": "PASS",
+            "detail": "13 files | 0.004 GB"
+        },
+        {
+            "category": "Inventory",
+            "name": "data/historical",
+            "status": "PASS",
+            "detail": "2,352 files | 0.149 GB"
+        },
+        {
+            "category": "Inventory",
+            "name": "data/live",
+            "status": "WARNING",
+            "detail": "0 files | 0.000 GB"
+        },
+        {
+            "category": "Inventory",
+            "name": "outputs",
+            "status": "PASS",
+            "detail": "35 files | 0.001 GB"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "guwahati_wards.geojson",
+            "status": "PASS",
+            "detail": "936,872 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "guwahati_boundary.geojson",
+            "status": "PASS",
+            "detail": "152,734 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "guwahati_extended_aoi.geojson",
+            "status": "PASS",
+            "detail": "16,055 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "03_01_hourly_weather.parquet",
+            "status": "PASS",
+            "detail": "2,382,816 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "03_01_daily_weather.csv",
+            "status": "PASS",
+            "detail": "449,159 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "03_01_annual_weather.csv",
+            "status": "PASS",
+            "detail": "1,515 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "04_01_sentinel1_inventory.csv",
+            "status": "PASS",
+            "detail": "142,909 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "04_01_orbit_date_inventory.csv",
+            "status": "PASS",
+            "detail": "82,905 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "04_02_flood_processing_manifest.csv",
+            "status": "PASS",
+            "detail": "100,208 bytes"
+        },
+        {
+            "category": "Existing outputs",
+            "name": "05_adoption_gate.json",
+            "status": "PASS",
+            "detail": "611 bytes"
+        },
+        {
+            "category": "Scientific status",
+            "name": "Step 05 adoption",
+            "status": "INFO",
+            "detail": "hold"
+        },
+        {
+            "category": "Scientific status",
+            "name": "Downstream approval",
+            "status": "INFO",
+            "detail": "False"
+        }
+    ],
+    "inventory": [
+        {
+            "directory": "data/raw",
+            "files": 137,
+            "size_gb": 0.0697
+        },
+        {
+            "directory": "data/processed",
+            "files": 13,
+            "size_gb": 0.0043
+        },
+        {
+            "directory": "data/historical",
+            "files": 2352,
+            "size_gb": 0.1494
+        },
+        {
+            "directory": "data/live",
+            "files": 0,
+            "size_gb": 0.0
+        },
+        {
+            "directory": "outputs",
+            "files": 35,
+            "size_gb": 0.001
+        }
+    ],
+    "historical_flood_adoption": {
+        "step": "05",
+        "status": "hold",
+        "archive_role": "provisional_satellite_observed_flood_candidates",
+        "downstream_approved": false,
+        "blocked_uses": [
+            "step_06_recurrence",
+            "step_10_susceptibility_labels"
+        ],
+        "reason": "The bounded investigation is complete. Results support provisional open-water candidates only. Same-sensor agreement was low and varied strongly by event, with no tested replacement justified for downstream use.",
+        "assessment": "outputs/reports/05_03_qc/assessment.md",
+        "independent_optical_availability_screen": "outputs/reports/05_04_optical_reference_screen.csv"
+    },
+    "scientific_validation_completed": false,
+    "status": "PASS_WITH_WARNINGS"
+}

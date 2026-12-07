@@ -1,0 +1,2 @@
+path,records,columns,status
+/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/news_intelligence/87_locality_gazetteer.geojson,100,locality|place_type|osm_id|osm_type|source|ward_number|geometry,AVAILABLE_FOR_REVIEW

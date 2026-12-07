@@ -1,0 +1,9 @@
+variable,minimum,maximum,mean,missing
+temperature_2m,7.7,38.3,24.187312125403412,0
+relative_humidity_2m,14.0,100.0,79.23645689257722,0
+soil_moisture_0_to_7cm,0.245,0.52,0.3967615721530659,0
+soil_moisture_7_to_28cm,0.279,0.52,0.3977640963577686,0
+precipitation,0.0,19.4,0.3033471645919779,0
+surface_pressure,978.7,1012.4,997.2720862148456,0
+wind_speed_10m,0.0,44.5,6.4867289073305665,0
+et0_fao_evapotranspiration,0.0,0.95,0.13816124942369756,0

@@ -1,0 +1,96 @@
+{
+    "project": "FloodWatch Guwahati",
+    "step": "02_02",
+    "timestamp": "2026-12-02T10:34:17.969795+05:30",
+    "boundary_source": "BharatAtlas / OpenCity",
+    "boundary_year": 2022,
+    "official_reference_documents": [
+        {
+            "name": "official_ward_map",
+            "source_page": "https://gmc.assam.gov.in/latest/final-delimitation-of-60-wards-map-of-guwahati-municipal-corporation",
+            "local_file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_boundaries/ward_map_23012022.pdf",
+            "download_url": null,
+            "status": "unavailable",
+            "error": "404 Client Error: Not Found for url: https://gmc.assam.gov.in/latest/final-delimitation-of-60-wards-map-of-guwahati-municipal-corporation"
+        },
+        {
+            "name": "official_delimitation",
+            "source_page": "https://gmc.assam.gov.in/latest/final-delimitation-of-proposed-60-wards-of-guwahati-municipal-corporation",
+            "local_file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_boundaries/final-draft-ward-gmc-updated1.pdf",
+            "download_url": null,
+            "status": "unavailable",
+            "error": "404 Client Error: Not Found for url: https://gmc.assam.gov.in/latest/final-delimitation-of-proposed-60-wards-of-guwahati-municipal-corporation"
+        }
+    ],
+    "official_reference_documents_available": 0,
+    "ward_count": 60,
+    "municipal_area_km2": 176.05520498169608,
+    "extended_area_km2": 565.4983501324853,
+    "buffer_m": 5000,
+    "geometry_checks_passed": false,
+    "official_coordinate_match_verified": false,
+    "newer_boundary_availability_verified": false,
+    "boundary_adoption": "HOLD",
+    "original_files_preserved": true,
+    "working_files": {},
+    "passed": 6,
+    "failed": 1,
+    "warnings": 2,
+    "checks": [
+        {
+            "check": "official_ward_map",
+            "status": "WARNING",
+            "detail": "404 Client Error: Not Found for url: https://gmc.assam.gov.in/latest/final-delimitation-of-60-wards-map-of-guwahati-municipal-corporation"
+        },
+        {
+            "check": "official_delimitation",
+            "status": "WARNING",
+            "detail": "404 Client Error: Not Found for url: https://gmc.assam.gov.in/latest/final-delimitation-of-proposed-60-wards-of-guwahati-municipal-corporation"
+        },
+        {
+            "check": "Wards",
+            "status": "PASS",
+            "detail": "60/60 valid geometries"
+        },
+        {
+            "check": "Municipal boundary",
+            "status": "FAIL",
+            "detail": "0/1 valid geometries"
+        },
+        {
+            "check": "Extended AOI",
+            "status": "PASS",
+            "detail": "1/1 valid geometries"
+        },
+        {
+            "check": "Ward numbering 1\u201360",
+            "status": "PASS",
+            "detail": "Missing: [] | Unexpected: []"
+        },
+        {
+            "check": "Unique LGD identifiers",
+            "status": "PASS",
+            "detail": "60"
+        },
+        {
+            "check": "Municipal boundary consistency",
+            "status": "PASS",
+            "detail": "0.0000000000 km2"
+        },
+        {
+            "check": "Extended buffer consistency",
+            "status": "PASS",
+            "detail": "0.0000000000 km2"
+        },
+        {
+            "check": "Municipal area",
+            "status": "INFO",
+            "detail": "176.055205 km2"
+        },
+        {
+            "check": "Extended area",
+            "status": "INFO",
+            "detail": "565.498350 km2"
+        }
+    ]
+}

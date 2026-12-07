@@ -1,0 +1,6 @@
+fold,training_cells,validation_cells,training_positive,validation_positive,training_blocks,validation_blocks,buffer_m
+1,10569,2680,774,91,49,13,200
+2,10522,2825,621,242,50,13,200
+3,10411,2771,746,124,54,9,200
+4,10394,2756,639,172,49,15,200
+5,9981,2991,544,258,49,14,200

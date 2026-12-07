@@ -1,0 +1,18 @@
+{
+  "municipal_cells": 17614,
+  "complete_predictor_cells": 17363,
+  "target_available_cells": 15109,
+  "training_eligible_cells": 14023,
+  "zero_detection_cells": 13136,
+  "positive_detection_cells": 887,
+  "minimum": 0.0,
+  "maximum": 37.774192810058594,
+  "mean": 0.3765394270787611,
+  "median": 0.0,
+  "standard_deviation": 2.4389682752739743,
+  "p25": 0.0,
+  "p75": 0.0,
+  "p90": 0.0,
+  "p95": 0.0788530483841896,
+  "p99": 14.649714832305913
+}

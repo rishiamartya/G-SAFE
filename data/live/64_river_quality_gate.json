@@ -1,0 +1,98 @@
+{
+  "official_gauge": false,
+  "river_reach_verified": false,
+  "display_as_brahmaputra_discharge": false,
+  "candidate_locations": [
+    {
+      "requested_latitude": 26.19,
+      "requested_longitude": 91.7,
+      "returned_latitude": 26.175003,
+      "returned_longitude": 91.67502,
+      "median_discharge_m3s": 3410.93,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.195,
+      "requested_longitude": 91.71,
+      "returned_latitude": 26.175003,
+      "returned_longitude": 91.725006,
+      "median_discharge_m3s": 0.23,
+      "maximum_discharge_m3s": 2.84,
+      "plausible_large_river_candidate": false,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.2,
+      "requested_longitude": 91.72,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.725006,
+      "median_discharge_m3s": 3410.93,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.2,
+      "requested_longitude": 91.73,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.725006,
+      "median_discharge_m3s": 3410.93,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.205,
+      "requested_longitude": 91.74,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.725006,
+      "median_discharge_m3s": 3410.93,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.205,
+      "requested_longitude": 91.75,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.775024,
+      "median_discharge_m3s": 3403.08,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.21,
+      "requested_longitude": 91.76,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.775024,
+      "median_discharge_m3s": 3403.08,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.215,
+      "requested_longitude": 91.77,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.775024,
+      "median_discharge_m3s": 3403.08,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    },
+    {
+      "requested_latitude": 26.22,
+      "requested_longitude": 91.78,
+      "returned_latitude": 26.225006,
+      "returned_longitude": 91.775024,
+      "median_discharge_m3s": 3403.08,
+      "maximum_discharge_m3s": 4314.19,
+      "plausible_large_river_candidate": true,
+      "river_reach_verified": false
+    }
+  ],
+  "reason": "Model grid reach requires independent hydrographic verification"
+}

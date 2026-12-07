@@ -1,0 +1,46 @@
+{
+  "step": 63,
+  "last_refresh_utc": "2026-12-07T11:49:31.095255+00:00",
+  "refresh_interval_seconds": 300,
+  "available_sources": 4,
+  "failed_sources": 0,
+  "sources": [
+    {
+      "dataset": "weather",
+      "status": "AVAILABLE",
+      "checked_at_utc": "2026-12-07T11:49:02.643119+00:00",
+      "records": 336,
+      "source": "Open-Meteo",
+      "data_time": "2026-12-07T17:15",
+      "retrieved_at_utc": "2026-12-07T11:49:02.580562+00:00"
+    },
+    {
+      "dataset": "river_discharge",
+      "status": "AVAILABLE",
+      "checked_at_utc": "2026-12-07T11:49:02.644667+00:00",
+      "records": 37,
+      "source": "GloFAS",
+      "retrieved_at_utc": "2026-12-07T11:38:04.807719+00:00"
+    },
+    {
+      "dataset": "sentinel1",
+      "status": "AVAILABLE",
+      "checked_at_utc": "2026-12-07T11:49:10.608027+00:00",
+      "records": 8,
+      "source": "Sentinel-1 GRD",
+      "data_time": "2026-12-06T23:54:26+00:00"
+    },
+    {
+      "dataset": "satellite_rainfall",
+      "status": "AVAILABLE",
+      "checked_at_utc": "2026-12-07T11:49:31.091996+00:00",
+      "records": 271,
+      "source": "GPM IMERG V07",
+      "data_time": "2026-12-06T03:30:00+00:00"
+    }
+  ],
+  "failures": [],
+  "confirmed_live_flood_extent": false,
+  "official_river_gauge_connected": false,
+  "status": "LIVE_BACKEND_READY"
+}

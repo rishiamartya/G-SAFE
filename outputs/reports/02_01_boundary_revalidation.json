@@ -1,0 +1,150 @@
+{
+    "project": "FloodWatch Guwahati",
+    "step": "02_01",
+    "timestamp": "2026-12-02T10:33:14.540438+05:30",
+    "ward_count": 60,
+    "source_boundary_year": 2022,
+    "source": "BharatAtlas / OpenCity",
+    "municipal_area_km2": 176.05520498169633,
+    "extended_area_km2": 565.4983501324716,
+    "ward_overlap_km2": 1.8661811947822572e-07,
+    "significant_overlap_pairs": 0,
+    "source_difference_km2": 0.0,
+    "boundary_difference_km2": 4.056547451189419e-14,
+    "buffer_difference_km2": 0.0,
+    "centroid_latitude": 26.148097123696104,
+    "centroid_longitude": 91.75484399228516,
+    "passed": 17,
+    "failed": 0,
+    "warnings": 1,
+    "checks": [
+        {
+            "check": "Original ward count",
+            "status": "PASS",
+            "detail": "60"
+        },
+        {
+            "check": "Processed ward count",
+            "status": "PASS",
+            "detail": "60"
+        },
+        {
+            "check": "raw_wards original geometry validity",
+            "status": "PASS",
+            "detail": "0 invalid geometries"
+        },
+        {
+            "check": "raw_wards repaired geometry validity",
+            "status": "PASS",
+            "detail": "60/60 usable features"
+        },
+        {
+            "check": "processed_wards original geometry validity",
+            "status": "PASS",
+            "detail": "0 invalid geometries"
+        },
+        {
+            "check": "processed_wards repaired geometry validity",
+            "status": "PASS",
+            "detail": "60/60 usable features"
+        },
+        {
+            "check": "municipal original geometry validity",
+            "status": "WARNING",
+            "detail": "1 invalid geometries"
+        },
+        {
+            "check": "municipal repaired geometry validity",
+            "status": "PASS",
+            "detail": "1/1 usable features"
+        },
+        {
+            "check": "extended original geometry validity",
+            "status": "PASS",
+            "detail": "0 invalid geometries"
+        },
+        {
+            "check": "extended repaired geometry validity",
+            "status": "PASS",
+            "detail": "1/1 usable features"
+        },
+        {
+            "check": "Original ward union area",
+            "status": "INFO",
+            "detail": "176.055205 km2"
+        },
+        {
+            "check": "Processed ward union area",
+            "status": "INFO",
+            "detail": "176.055205 km2"
+        },
+        {
+            "check": "Municipal boundary area",
+            "status": "INFO",
+            "detail": "176.055205 km2"
+        },
+        {
+            "check": "Published area consistency",
+            "status": "PASS",
+            "detail": "0.002724% difference"
+        },
+        {
+            "check": "Original versus processed spatial difference",
+            "status": "PASS",
+            "detail": "0.00000000 km2"
+        },
+        {
+            "check": "Ward union versus municipal boundary",
+            "status": "PASS",
+            "detail": "0.00000000 km2"
+        },
+        {
+            "check": "Total ward overlap",
+            "status": "PASS",
+            "detail": "0.00000019 km2"
+        },
+        {
+            "check": "Ward pairs overlapping above 100 m2",
+            "status": "PASS",
+            "detail": "0"
+        },
+        {
+            "check": "Candidate ward identifier fields",
+            "status": "INFO",
+            "detail": "['ward_lgd_code', 'ward_lgd_name', 'sourcewardname', 'sourcewardcode']"
+        },
+        {
+            "check": "Extended AOI area",
+            "status": "INFO",
+            "detail": "565.498350 km2"
+        },
+        {
+            "check": "Municipal area outside extended AOI",
+            "status": "PASS",
+            "detail": "0.00000000 km2"
+        },
+        {
+            "check": "Existing versus reconstructed buffer",
+            "status": "PASS",
+            "detail": "0.00000000 km2"
+        },
+        {
+            "check": "Municipal centroid",
+            "status": "INFO",
+            "detail": "26.148097, 91.754844"
+        },
+        {
+            "check": "Configured city point inside municipality",
+            "status": "PASS",
+            "detail": "True"
+        },
+        {
+            "check": "Geographic bounds",
+            "status": "INFO",
+            "detail": "[91.6346892175721, 26.084218734627296, 91.8521441217178, 26.209286963344507]"
+        }
+    ],
+    "official_boundary_verified": false,
+    "original_files_preserved": true,
+    "status": "PASS_WITH_WARNINGS"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "RECOVERY_AND_REVIEW_QUEUE_COMPLETE",
+  "original_news_records": 203,
+  "direct_references_discovered": 15,
+  "gdelt_recent_records": 0,
+  "article_status_counts": {
+    "RELEVANT_ARTICLE": 13,
+    "RETRIEVAL_UNRESOLVED": 1,
+    "IRRELEVANT": 1
+  },
+  "relevant_articles": 13,
+  "articles_with_date_candidates": 0,
+  "articles_with_locality_mentions": 11,
+  "photograph_references": 13,
+  "incident_candidates": 76,
+  "archive_checks_completed": 1,
+  "archive_snapshots_available": 0,
+  "verified_flood_incidents": 0,
+  "independent_flood_validation": false,
+  "archive_completeness_verified": false,
+  "synthetic_data_created": false,
+  "scientific_adoption_hold_preserved": true,
+  "elapsed_minutes": 4.56
+}

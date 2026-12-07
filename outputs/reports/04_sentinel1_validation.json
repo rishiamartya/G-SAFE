@@ -1,0 +1,153 @@
+{
+  "step": "04",
+  "timestamp": "2026-12-02T10:36:53.481447+05:30",
+  "scenes": 577,
+  "acquisitions": 557,
+  "monsoon_acquisitions": 279,
+  "reference_groups": 30,
+  "limited_acquisitions": 92,
+  "passed": 27,
+  "failed": 0,
+  "warnings": 0,
+  "status": "PASS",
+  "scene_errors": [],
+  "reference_errors": [],
+  "checks": [
+    {
+      "check": "Scene count",
+      "status": "PASS",
+      "detail": "577"
+    },
+    {
+      "check": "Acquisition count",
+      "status": "PASS",
+      "detail": "557"
+    },
+    {
+      "check": "Monsoon count",
+      "status": "PASS",
+      "detail": "279"
+    },
+    {
+      "check": "Unique satellite scenes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unique monsoon acquisition IDs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Historical year coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Reference group count",
+      "status": "PASS",
+      "detail": "30"
+    },
+    {
+      "check": "Valid reference months",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid monsoon months",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Scene year consistency",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Nominal radar resolution",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Expected orbit groups",
+      "status": "PASS",
+      "detail": "[('ASCENDING', 41), ('DESCENDING', 77), ('DESCENDING', 150)]"
+    },
+    {
+      "check": "Unique orbit-date groups",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Scene-to-acquisition consistency",
+      "status": "PASS",
+      "detail": "0 mismatches"
+    },
+    {
+      "check": "All scenes assigned exactly once",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Complete monsoon manifest",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Same-year and same-orbit reference matching",
+      "status": "PASS",
+      "detail": "0 errors"
+    },
+    {
+      "check": "valid_gmc_pct",
+      "status": "PASS",
+      "detail": "19.27% to 100.00%"
+    },
+    {
+      "check": "valid_extended_pct",
+      "status": "PASS",
+      "detail": "27.31% to 99.74%"
+    },
+    {
+      "check": "reference_gmc_at_least_three_pct",
+      "status": "PASS",
+      "detail": "20.70% to 100.00%"
+    },
+    {
+      "check": "reference_extended_at_least_three_pct",
+      "status": "PASS",
+      "detail": "28.67% to 100.00%"
+    },
+    {
+      "check": "joint_gmc_pct",
+      "status": "PASS",
+      "detail": "19.45% to 100.00%"
+    },
+    {
+      "check": "joint_extended_pct",
+      "status": "PASS",
+      "detail": "27.55% to 100.00%"
+    },
+    {
+      "check": "All acquisitions have usable joint coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Municipal joint coverage consistency",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Extended joint coverage consistency",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Processing readiness",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "flood_classification_validated": false
+}

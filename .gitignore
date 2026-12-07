@@ -1,0 +1,43 @@
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+cache/
+
+# System and IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+service_account*.json
+*.pem
+*.key
+
+# Development backups
+backups/
+*.bak*
+*.pre[0-9]*.py
+
+# Temporary files
+*.tmp
+*.log
+
+# Raw research data and heavy outputs
+data/raw/
+outputs/publication_figures/
+outputs/logs/
+outputs/progress*.json
+
+# Additional temporary files
+*.swp
+*.swo
+.ipynb_checkpoints/

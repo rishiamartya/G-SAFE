@@ -1,0 +1,150 @@
+{
+  "step": 70,
+  "selected_model": "XGB",
+  "selected_parameters": {
+    "subsample": 1.0,
+    "reg_lambda": 5,
+    "reg_alpha": 1,
+    "n_estimators": 300,
+    "min_child_weight": 1,
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "colsample_bytree": 0.6
+  },
+  "final_search": {
+    "RF": {
+      "params": {
+        "n_estimators": 200,
+        "min_samples_leaf": 5,
+        "max_features": 0.5,
+        "max_depth": 12
+      },
+      "inner_RMSE": 1.7780494022253344
+    },
+    "ET": {
+      "params": {
+        "n_estimators": 200,
+        "min_samples_leaf": 3,
+        "max_features": 0.9,
+        "max_depth": 20
+      },
+      "inner_RMSE": 1.8161266250645132
+    },
+    "XGB": {
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 5,
+        "reg_alpha": 1,
+        "n_estimators": 300,
+        "min_child_weight": 1,
+        "max_depth": 4,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.6
+      },
+      "inner_RMSE": 1.7590778673846348
+    },
+    "HURDLE_RF": {
+      "params": {
+        "n_estimators": 300,
+        "min_samples_leaf": 15,
+        "max_features": 0.5,
+        "max_depth": 12
+      },
+      "inner_RMSE": 1.761513793433786
+    }
+  },
+  "predictors": [
+    "elevation_m",
+    "slope_deg",
+    "aspect_sin",
+    "aspect_cos",
+    "surface_laplacian_m_inv",
+    "upstream_area_km2",
+    "hand_m",
+    "twi",
+    "log_spi",
+    "drainage_length_density_km_km2",
+    "distance_to_drainage_m",
+    "distance_to_rivers_m",
+    "lulc_2026",
+    "built_probability_2026",
+    "ndvi_2026",
+    "soil_texture",
+    "mean_monsoon_rainfall_mm",
+    "distance_to_roads_m"
+  ],
+  "categorical_predictors": [
+    "lulc_2026",
+    "soil_texture"
+  ],
+  "training_cells": 14023,
+  "prediction_cells": 17363,
+  "positive_training_cells": 887,
+  "positive_prevalence": 0.06325322684161734,
+  "minimum_support": 1000,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "block_size_m": 2000,
+  "buffer_m": 200,
+  "search_configurations_per_family": 10,
+  "nested_selection_metrics": {
+    "RMSE": 1.8543450833625426,
+    "MAE": 0.36746879389654435,
+    "R2": 0.42194546636062813,
+    "Spearman": 0.36346953069063204,
+    "Positive_MAE": 4.404598623354557,
+    "Positive_RMSE": 7.0561602209593195,
+    "PR_AUC_AP": 0.7035018271368628,
+    "ROC_AUC": 0.9264649364140578
+  },
+  "baseline_skill_pass": true,
+  "fold_models": {
+    "RF": [
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_1_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_2_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_3_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_4_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_5_RF.joblib"
+    ],
+    "ET": [
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_1_ET.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_2_ET.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_3_ET.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_4_ET.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_5_ET.joblib"
+    ],
+    "XGB": [
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_1_XGB.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_2_XGB.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_3_XGB.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_4_XGB.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_5_XGB.joblib"
+    ],
+    "HURDLE_RF": [
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_1_HURDLE_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_2_HURDLE_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_3_HURDLE_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_4_HURDLE_RF.joblib",
+      "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_5_HURDLE_RF.joblib"
+    ]
+  },
+  "selection_fold_models": [
+    "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_1_RF.joblib",
+    "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_2_HURDLE_RF.joblib",
+    "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_3_XGB.joblib",
+    "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_4_XGB.joblib",
+    "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/processed/geoai/70_training_cache/4a2d9722ce061fc0/fold_5_RF.joblib"
+  ],
+  "model_path": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/outputs/models/70_selected_geoai_model.joblib",
+  "cache_signature": "4a2d9722ce061fc0",
+  "target": "historical_detection_frequency_pct",
+  "prediction_variability": "Same-family outer-fold disagreement",
+  "independent_flood_validation": false,
+  "confirmed_flood_probability": false,
+  "operational_flood_model_approved": false,
+  "scientific_adoption_hold_preserved": true,
+  "synthetic_data_created": false,
+  "missing_values_imputed": false,
+  "elapsed_minutes": 12.047337436676026,
+  "status": "EXPERIMENTAL_MODEL_SKILL_PASS"
+}

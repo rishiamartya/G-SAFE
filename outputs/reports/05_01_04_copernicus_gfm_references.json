@@ -1,0 +1,928 @@
+{
+  "catalog": "https://stac.eodc.eu/api/v1/collections/GFM",
+  "terms": "https://global-flood.emergency.copernicus.eu/terms-of-service/",
+  "bbox": [
+    91.58468136921779,
+    26.03907850309143,
+    91.9021662459581,
+    26.254403112603836
+  ],
+  "comparability": "Shared Sentinel-1 sensor. Check item timing and mask before comparison.",
+  "items": [
+    {
+      "acquisition_id": "20240617_A_ASCENDING_41_54363",
+      "gfm_item": "ENSEMBLE_FLOOD_20240617T115741_VV_AS020M_E039N024T3",
+      "status": "partial",
+      "catalog_properties": {
+        "gsd": 20,
+        "created": "2024-11-06T14:12:19.236033+00:00",
+        "datetime": "2024-06-17T11:57:41Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 6575,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": false,
+        "floodable_pixels": 3180601,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "GFM v3.1.0",
+        "processing:datetime": "2024-06-17T16:10:14.708096Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT v3.1.0"
+        },
+        "ratio_after_blob_removal": 0.43467680608365017
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2024-06-17T11:55:16Z/2024-06-17T12:01:16Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "error": "ValueError"
+        },
+        "exclusion_mask": {
+          "error": "ValueError"
+        }
+      }
+    },
+    {
+      "acquisition_id": "20240617_A_ASCENDING_41_54363",
+      "gfm_item": "ENSEMBLE_FLOOD_20240617T115716_VV_AS020M_E039N024T3",
+      "status": "downloaded",
+      "catalog_properties": {
+        "gsd": 20,
+        "created": "2024-11-06T14:12:25.987459+00:00",
+        "datetime": "2024-06-17T11:57:16Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 2503684,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": true,
+        "floodable_pixels": 39429382,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "GFM v3.1.0",
+        "processing:datetime": "2024-06-17T16:39:40.776252Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT v3.1.0"
+        },
+        "ratio_after_blob_removal": 0.767631618047645
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2024-06-17T11:55:16Z/2024-06-17T12:01:16Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/flood_extent/AS020M/2024/06/17/ENSEMBLE_FLOOD_20240617T115716_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2024_ENSEMBLE_FLOOD_20240617T115716_VV_AS020M_E039N024T3_ensemble_flood_extent.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 2028967,
+            "1": 8783
+          }
+        },
+        "exclusion_mask": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/exlusion_mask/AS020M/2024/06/17/ENSEMBLE_EXCLAYER_20240617T115716_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2024_ENSEMBLE_FLOOD_20240617T115716_VV_AS020M_E039N024T3_exclusion_mask.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 667421,
+            "1": 1370329
+          }
+        }
+      }
+    },
+    {
+      "acquisition_id": "20240617_A_ASCENDING_41_54363",
+      "gfm_item": "ENSEMBLE_FLOOD_20240617T115651_VV_AS020M_E039N024T3",
+      "status": "partial",
+      "catalog_properties": {
+        "gsd": 20,
+        "created": "2024-11-06T14:12:23.056253+00:00",
+        "datetime": "2024-06-17T11:56:51Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 6086039,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": true,
+        "floodable_pixels": 36980753,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "GFM v3.1.0",
+        "processing:datetime": "2024-06-17T16:54:39.738205Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT v3.1.0"
+        },
+        "ratio_after_blob_removal": 0.8896035664575925
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2024-06-17T11:55:16Z/2024-06-17T12:01:16Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "error": "ValueError"
+        },
+        "exclusion_mask": {
+          "error": "ValueError"
+        }
+      }
+    },
+    {
+      "acquisition_id": "20250813_A_DESCENDING_77_60524",
+      "gfm_item": "ENSEMBLE_FLOOD_20250813T234729_VV_AS020M_E039N024T3",
+      "status": "downloaded",
+      "catalog_properties": {
+        "gsd": 20.0,
+        "created": "2025-08-14T03:56:48.463471Z",
+        "datetime": "2025-08-13T23:47:29Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 840414,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": false,
+        "floodable_pixels": 29014514,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "v4.0.0",
+        "processing:datetime": "2025-08-14T03:55:38.621095Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT"
+        }
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2025-08-13T23:45:04Z/2025-08-13T23:51:04Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/flood_extent/AS020M/2025/08/13/ENSEMBLE_FLOOD_20250813T234729_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2025_ENSEMBLE_FLOOD_20250813T234729_VV_AS020M_E039N024T3_ensemble_flood_extent.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 1238407,
+            "1": 2896
+          }
+        },
+        "exclusion_mask": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/exlusion_mask/AS020M/2025/08/13/ENSEMBLE_EXCLAYER_20250813T234729_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2025_ENSEMBLE_FLOOD_20250813T234729_VV_AS020M_E039N024T3_exclusion_mask.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 303665,
+            "1": 937638
+          }
+        }
+      }
+    },
+    {
+      "acquisition_id": "20250813_A_DESCENDING_77_60524",
+      "gfm_item": "ENSEMBLE_FLOOD_20250813T234704_VV_AS020M_E039N024T3",
+      "status": "downloaded",
+      "catalog_properties": {
+        "gsd": 20.0,
+        "created": "2025-08-14T04:15:26.739819Z",
+        "datetime": "2025-08-13T23:47:04Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 743395,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": true,
+        "floodable_pixels": 33522582,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "v4.0.0",
+        "processing:datetime": "2025-08-14T04:14:18.976366Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT"
+        }
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2025-08-13T23:45:04Z/2025-08-13T23:51:04Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/flood_extent/AS020M/2025/08/13/ENSEMBLE_FLOOD_20250813T234704_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2025_ENSEMBLE_FLOOD_20250813T234704_VV_AS020M_E039N024T3_ensemble_flood_extent.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 781664,
+            "1": 7989
+          }
+        },
+        "exclusion_mask": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/exlusion_mask/AS020M/2025/08/13/ENSEMBLE_EXCLAYER_20250813T234704_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2025_ENSEMBLE_FLOOD_20250813T234704_VV_AS020M_E039N024T3_exclusion_mask.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 386266,
+            "1": 403387
+          }
+        }
+      }
+    },
+    {
+      "acquisition_id": "20250813_A_DESCENDING_77_60524",
+      "gfm_item": "ENSEMBLE_FLOOD_20250813T234635_VV_AS020M_E039N024T3",
+      "status": "partial",
+      "catalog_properties": {
+        "gsd": 20.0,
+        "created": "2025-08-14T04:10:49.696855Z",
+        "datetime": "2025-08-13T23:46:35Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 753,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": false,
+        "floodable_pixels": 5386518,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "v4.0.0",
+        "processing:datetime": "2025-08-14T04:09:41.441443Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT"
+        }
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2025-08-13T23:45:04Z/2025-08-13T23:51:04Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "error": "ValueError"
+        },
+        "exclusion_mask": {
+          "error": "ValueError"
+        }
+      }
+    },
+    {
+      "acquisition_id": "20260710_D_DESCENDING_77_3618",
+      "gfm_item": "ENSEMBLE_FLOOD_20260710T234639_VV_AS020M_E039N024T3",
+      "status": "downloaded",
+      "catalog_properties": {
+        "gsd": 20.0,
+        "parent": "S1D_IW_GRDH_1SDV_20260710T234639_20260710T234704_003618_006723_DF3E",
+        "created": "2026-07-11T04:03:36.448365Z",
+        "datetime": "2026-07-10T23:46:39Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 945456,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": false,
+        "floodable_pixels": 29172881,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "v4.1.1",
+        "processing:datetime": "2026-07-11T04:02:43.448095Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT"
+        }
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2026-07-10T23:44:14Z/2026-07-10T23:50:14Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/flood_extent/AS020M/2026/07/10/ENSEMBLE_FLOOD_20260710T234639_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2026_ENSEMBLE_FLOOD_20260710T234639_VV_AS020M_E039N024T3_ensemble_flood_extent.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 1093470,
+            "1": 1215
+          }
+        },
+        "exclusion_mask": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/exlusion_mask/AS020M/2026/07/10/ENSEMBLE_EXCLAYER_20260710T234639_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2026_ENSEMBLE_FLOOD_20260710T234639_VV_AS020M_E039N024T3_exclusion_mask.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 247780,
+            "1": 847430
+          }
+        }
+      }
+    },
+    {
+      "acquisition_id": "20260710_D_DESCENDING_77_3618",
+      "gfm_item": "ENSEMBLE_FLOOD_20260710T234614_VV_AS020M_E039N024T3",
+      "status": "downloaded",
+      "catalog_properties": {
+        "gsd": 20.0,
+        "parent": "S1D_IW_GRDH_1SDV_20260710T234614_20260710T234639_003618_006723_D639",
+        "created": "2026-07-11T03:58:14.059957Z",
+        "datetime": "2026-07-10T23:46:14Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 530185,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": true,
+        "floodable_pixels": 34017118,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "v4.1.1",
+        "processing:datetime": "2026-07-11T03:57:09.590523Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT"
+        }
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2026-07-10T23:44:14Z/2026-07-10T23:50:14Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/flood_extent/AS020M/2026/07/10/ENSEMBLE_FLOOD_20260710T234614_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2026_ENSEMBLE_FLOOD_20260710T234614_VV_AS020M_E039N024T3_ensemble_flood_extent.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 932111,
+            "1": 3648
+          }
+        },
+        "exclusion_mask": {
+          "url": "https://data.eodc.eu/collections/GFM_LAYERS/exlusion_mask/AS020M/2026/07/10/ENSEMBLE_EXCLAYER_20260710T234614_VV_AS020M_E039N024T3.tif",
+          "file": "/Users/amartyarishi/Downloads/Guwahati_Floodwatch/data/raw/official_references/copernicus_gfm/2026_ENSEMBLE_FLOOD_20260710T234614_VV_AS020M_E039N024T3_exclusion_mask.tif",
+          "resolution": [
+            20.0,
+            20.0
+          ],
+          "class_counts": {
+            "0": 451124,
+            "1": 484635
+          }
+        }
+      }
+    },
+    {
+      "acquisition_id": "20260710_D_DESCENDING_77_3618",
+      "gfm_item": "ENSEMBLE_FLOOD_20260710T234545_VV_AS020M_E039N024T3",
+      "status": "partial",
+      "catalog_properties": {
+        "gsd": 20.0,
+        "parent": "S1D_IW_GRDH_1SDV_20260710T234545_20260710T234614_003618_006723_A283",
+        "created": "2026-07-11T03:55:20.451852Z",
+        "datetime": "2026-07-10T23:45:45Z",
+        "Equi7Tile": "AS020M_E039N024T3",
+        "blocksize": {
+          "x": 512,
+          "y": 512
+        },
+        "proj:bbox": [
+          3900000,
+          2400000,
+          4200000,
+          2700000
+        ],
+        "proj:wkt2": "PROJCS[\"Azimuthal_Equidistant\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Azimuthal_Equidistant\"],PARAMETER[\"false_easting\",4340913.84808],PARAMETER[\"false_northing\",4812712.92347],PARAMETER[\"longitude_of_center\",94.0],PARAMETER[\"latitude_of_center\",47.0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]]]",
+        "proj:shape": [
+          15000,
+          15000
+        ],
+        "constellation": "sentinel-1",
+        "flood_members": {
+          "DLR": true,
+          "TUW": true,
+          "LIST": true
+        },
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                3900000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2700000.0
+              ],
+              [
+                4200000.0,
+                2400000.0
+              ],
+              [
+                3900000.0,
+                2400000.0
+              ]
+            ]
+          ]
+        },
+        "flooded_pixels": 2233,
+        "proj:transform": [
+          20,
+          0,
+          3900000,
+          0,
+          -20,
+          2700000
+        ],
+        "anomaly_detected": false,
+        "floodable_pixels": 5402010,
+        "processing:level": "L3",
+        "processing:lineage": "Global Flood Monitoring",
+        "processing:version": "v4.1.1",
+        "processing:datetime": "2026-07-11T03:54:31.978111Z",
+        "processing:facility": "EODC GmbH, Vienna",
+        "processing:software": {
+          "GFM": "NRT"
+        }
+      },
+      "query": {
+        "bbox": "91.58468136921779,26.03907850309143,91.9021662459581,26.254403112603836",
+        "datetime": "2026-07-10T23:44:14Z/2026-07-10T23:50:14Z",
+        "limit": 20
+      },
+      "assets": {
+        "ensemble_flood_extent": {
+          "error": "ValueError"
+        },
+        "exclusion_mask": {
+          "error": "ValueError"
+        }
+      }
+    }
+  ]
+}
